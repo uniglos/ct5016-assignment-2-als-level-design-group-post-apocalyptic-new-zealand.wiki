@@ -13,7 +13,14 @@ This inspires the layout of the level - the player starts trekking along a concr
 
 ## Ice Spikes biome - Minecraft
 
-Minecraft is a open sandbox game built around exploration. The player can traverse an essentially infinite world, finding familiar biomes such as Forests, Deserts and Oceans. A much rarer biome is the Ice spikes, inspired by rare natural phenomana that cause giant ice structures to populate an otherwise plain snow desert.
+Minecraft is a open sandbox game built around exploration. The player can traverse an essentially infinite world, finding familiar biomes such as Forests, Deserts and Oceans. A much rarer biome is the Ice spikes, inspired by rare natural phenomena that cause giant ice structures to populate an otherwise plain snow desert. They match the otherworldly frozen setting used for the ice level concept.
 
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/98ab3350-5af7-4e21-84de-a57d047cebd3" />
+Above is examples of common minecraft biomes, contrasted below with a screenshot of the Ice Spikes.
 <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/218966bf-3d66-4005-b6ee-f88c7a9a7063" />
 
+
+Whilst the other biomes in the game are recognisable to most players across the world, the Ice Spikes is less familiar. It is made of ice that would begin to melt in warmer biomes in the game, giving it a delicate and ethereal feel. The spikes themselves have a different profile to any of the trees or structures in the game, and the largest stand much taller than most houses or trees. This creates a sense of wonder for players who have played for hours without seeing anything similar to this less common biome.
+
+Using distinctively shaped ice structures in the level could invoke similar responses of wonder and novelty in players of the level.
