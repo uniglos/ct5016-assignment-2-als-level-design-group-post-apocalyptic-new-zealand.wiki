@@ -19,12 +19,17 @@ The first few lines read as follows:
 
 `Deliver the package at the north entrance to the Vegas Strip, by way of Freeside. An agent of the recipient will meet you at the checkpoint, take possession of the package, and pay for the delivery. Bring the payment to Johnson Nash at the Mojave Express agency in Primm.` Fallout Wiki Contributors (2024)
 
-Skimming through, the last line of the first paragraph is the town's name. Furthermore, It is also the residence of the only named character in the entire order. This informs the player about an actual person the player can locate and question. With the order being shrouded in mystery, the strongest lead for more information is the local town of Primm.
+Even by skimming through, players will likely notice the last word of the first paragraph - Primm. Furthermore, It is also the residence of the only named character in the entire order. This informs the player about an actual person the player can locate in the game world and question. With the order being shrouded in mystery, this means the strongest lead for gathering information is the local town of Primm.
 
-By opening and reading the note, the player has been told to go to Primm indirectly, whether it just being the only named town they know of or a more in-depth desire to learn more about their delivery from Johnson Nash.
+Therefore, by opening and reading the note, the player has been made aware of Primm and indirectly been instructed to travel there.
 
 
 ## The Locals
+Questioning the locals of Goodsprings about the man who shot you will also give players a more direct nudge towards the town of Primm. Sunny Smiles, the most friendly member of the town, will teach the player how to shoot guns in a short tutorial segment. Going back to her after this will let the player ask about several topics
+
+to-do: she can talk about the quarry junction and primm if you ask about nearby places, you can directly ask for directions to primm
+
+
 [[Sunny smiles basically tells you to go to primm and you can ask for directiosn]]
 
 ## The Quarry Junction
