@@ -17,11 +17,11 @@ The first few lines read as follows:
 
 `INSTRUCTIONS`
 
-`Deliver the package at the north entrance to the Vegas Strip, by way of Freeside. An agent of the recipient will meet you at the checkpoint, take possession of the package, and pay for the delivery. Bring the payment to Johnson Nash at the Mojave Express agency in Primm.`
+`Deliver the package at the north entrance to the Vegas Strip, by way of Freeside. An agent of the recipient will meet you at the checkpoint, take possession of the package, and pay for the delivery. Bring the payment to Johnson Nash at the Mojave Express agency in Primm.` Fallout Wiki Contributors (2024)
 
 Skimming through, the last line of the first paragraph is the town's name. Furthermore, It is also the residence of the only named character in the entire order. This informs the player about an actual person the player can locate and question. With the order being shrouded in mystery, the strongest lead for more information is the local town of Primm.
 
-By opening and reading the note, the player has been told to go to Primm indirectly, whether it just being the only named town they know of or a more in-depth desire to learn more about their delivery from Johnson Nash. Fallout Wiki Contributors (2024)'
+By opening and reading the note, the player has been told to go to Primm indirectly, whether it just being the only named town they know of or a more in-depth desire to learn more about their delivery from Johnson Nash.
 
 
 ## The Locals
