@@ -21,7 +21,7 @@ The first few lines read as follows:
 
 Skimming through, the last line of the first paragraph is the town's name. Furthermore, It is also the residence of the only named character in the entire order. This informs the player about an actual person the player can locate and question. With the order being shrouded in mystery, the strongest lead for more information is the local town of Primm.
 
-By opening and reading the note, the player has been told to go to Primm indirectly, whether it just being the only named town they know of or a more in-depth desire to learn more about their delivery from Johnson Nash.
+By opening and reading the note, the player has been told to go to Primm indirectly, whether it just being the only named town they know of or a more in-depth desire to learn more about their delivery from Johnson Nash. Fallout Wiki Contributors (2024)'
 
 
 ## The Locals
@@ -47,3 +47,5 @@ New Vegas balances player freedom
 - Open level, closed story. The level can be explored in various ways, but there is always an intended path that the player is tethered to.
 
 
+# Bibliography
+Fallout Wiki Contributors (2024). Mojave Express delivery order. [online] Fallout Wiki. Available at: https://fallout.fandom.com/wiki/Mojave_Express_delivery_order_(6_of_6) [Accessed 3 Feb. 2026].
