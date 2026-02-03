@@ -10,3 +10,10 @@ The latter concept could be used to explore a 'Nature prevails all' theme. After
 This inspires the layout of the level - the player starts trekking along a concrete road before going off the beaten path on the other side, getting further into the empty wilderness before finding the hot springs that harbour the last remaining life.
 
 # Gathering Reference and Inspiration
+
+## Ice Spikes biome - Minecraft
+
+Minecraft is a open sandbox game built around exploration. The player can traverse an essentially infinite world, finding familiar biomes such as Forests, Deserts and Oceans. A much rarer biome is the Ice spikes, inspired by rare natural phenomana that cause giant ice structures to populate an otherwise plain snow desert.
+
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/218966bf-3d66-4005-b6ee-f88c7a9a7063" />
+
