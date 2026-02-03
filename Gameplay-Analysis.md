@@ -7,12 +7,11 @@ To-do checklist:
 The main questline of Fallout: New Vegas has the Courier - the player character - chasing after the man who shot them in the opening cutscene. After exploring the starting town of Goodpsrings, the next town they are intended to visit on the main questline is Primm. However, New Vegas is an open world game which gives the player agency to, intentionally or not, stray from this main questline. New Vegas uses several gameplay mechanics to steer players back on course to investigating the town of Primm. 
 
 
-
 ## The Delivery Order
 
-New vegas uses the narrative 
+New vegas uses the narrative to highlight Primm as an important location along their path of 
 
-One of the few items the player starts with in the game is the delivery order that describes the contents and destination of the package the courier was delivering. The unusual package, a single poker chip composed of platinum, is not explained in the order. The Courier was robbed of and almost killed over this chip
+One of the few items the player starts with in the game is the delivery order. This vaguely describes the contents and destination of the package the courier was delivering. The Courier was robbed of and almost killed over this delivery and yet they know little of it ; The unusual package, a single poker chip composed of platinum, has no explained purpose in the orders paperwork.
 
 The first few lines read as follows:
 
@@ -21,6 +20,9 @@ The first few lines read as follows:
 `Deliver the package at the north entrance to the Vegas Strip, by way of Freeside. An agent of the recipient will meet you at the checkpoint, take possession of the package, and pay for the delivery. Bring the payment to Johnson Nash at the Mojave Express agency in Primm.`
 
 Skimming through, the last line of the first paragraph is the town's name. Furthermore, It is also the residence of the only named character in the entire order. This informs the player about an actual person the player can locate and question. With the order being shrouded in mystery, the strongest lead for more information is the local town of Primm.
+
+By opening and reading the note, the player has been told to go to Primm indirectly, whether it just being the only named town they know of or a more in-depth desire to learn more about their delivery from Johnson Nash.
+
 
 ## The Locals
 [[Sunny smiles basically tells you to go to primm and you can ask for directiosn]]
