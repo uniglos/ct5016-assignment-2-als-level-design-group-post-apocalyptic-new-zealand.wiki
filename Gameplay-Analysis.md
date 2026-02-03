@@ -39,4 +39,9 @@ Should they admit defeat, the only other main road goes east directly through Pr
 New Vegas balances player freedom 
 
 
+## What could be used in a Post-Apocalyptic New Zealand level
+
+- A note. Ties the player in to the story, gives them a name to look out for
+
+
 
