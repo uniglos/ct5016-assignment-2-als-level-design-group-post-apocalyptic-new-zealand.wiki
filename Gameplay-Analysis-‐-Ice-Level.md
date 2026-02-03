@@ -2,7 +2,7 @@ To-do checklist:
 * New vegas - getting to primm (the road sign, the dialogue, the blockades all stopping you going off on a whim)
 *  Ultrakill - 2-1 has a very interesting 
 
-# Getting to Primm - New Vegas Analysis
+# The Road to Primm - New Vegas Analysis
 
 The main questline of Fallout: New Vegas has the Courier - the player character - chasing after the man who shot them in the opening cutscene. After exploring the starting town of Goodpsrings, the next town they are intended to visit on the main questline is Primm. However, New Vegas is an open world game which gives the player agency to, intentionally or not, stray from this main questline. New Vegas uses several gameplay mechanics to steer players back on course to investigating the town of Primm. 
 
