@@ -44,6 +44,6 @@ New Vegas balances player freedom
 ## What could be used in a Post-Apocalyptic New Zealand level
 
 - A note. Ties the player in to the story, gives them a name to look out for
-
+- Open level, closed story. The level can be explored in various ways, but there is always an intended path that the player is tethered to.
 
 
