@@ -1,0 +1,5 @@
+When brainstorming I landed on 3 main concepts I wanted to explore further
+
+* new Zealand Pompeii - find depressing or sometimes funny stories in the environment. families buried under volcanic ash, famous NZ buildings reduced to rubble.
+* the population of new Zealand is missing. empty prams and personal belongings litter the streets. are they still alive out there? you start running into hostile aliens and the longer you sneak past these aliens, the more you learn that these are just weaker scavenger aliens. _god knows what it was that actually took the humans._
+* walking down a mountain new Zealand road. nature is stunning - birds, trees. audio reflects this. you pass through a mountain tunnel and emerge on the otherside to a beautiful but tragic icy wasteland. 
