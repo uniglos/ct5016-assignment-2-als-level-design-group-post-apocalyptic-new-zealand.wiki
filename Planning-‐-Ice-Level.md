@@ -23,4 +23,6 @@ Above is examples of common minecraft biomes, contrasted below with a screenshot
 
 Whilst the other biomes in the game are recognisable to most players across the world, the Ice Spikes is less familiar. It is made of ice that would begin to melt in warmer biomes in the game, giving it a delicate and ethereal feel. The spikes themselves have a different profile to any of the trees or structures in the game, and the largest stand much taller than most houses or trees. This creates a sense of wonder for players who have played for hours without seeing anything similar to this less common biome.
 
-Using distinctively shaped ice structures in the level could invoke similar responses of wonder and novelty in players of the level.
+Using distinctively shaped ice structures in the level could invoke similar responses of wonder and novelty in players of the New Zealand level.
+
+## Ice Spikes biome - Minecraft
