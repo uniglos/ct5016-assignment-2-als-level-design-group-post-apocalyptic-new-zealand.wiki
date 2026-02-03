@@ -5,3 +5,5 @@ When brainstorming I landed on 3 main concepts I wanted to explore further
 * walking down a mountain new Zealand road. nature is stunning - birds, trees. audio reflects this. you pass through a mountain tunnel and emerge on the otherside to a beautiful but tragic icy wasteland. 
 
 The latter concept could be used to explore a 'Nature prevails all' theme. After exploring, the player comes across hot springs that act as scattered oases in the frigid wastes of New Zealand.
+
+This inspires the layout of the level - the player starts trekking along a concrete road before going off the beaten path on the other side, getting further into the empty wilderness before finding the hot springs that harbour the last remaining life.
