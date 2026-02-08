@@ -28,7 +28,7 @@ Using distinctively shaped ice structures in the level could invoke similar resp
 ## Ishgard - Final Fantasy XIV: A Realm Reborn
 notes to be organised:
 - this inspired the setting to be fantasy before the ice spread across nz
-- a nic
+- architecture is really nice and will be used in the levls
 
 ## Shadow Cursed Lands - BG3
 notes to be organised:
