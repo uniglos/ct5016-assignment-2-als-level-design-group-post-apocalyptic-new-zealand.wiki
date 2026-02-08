@@ -25,4 +25,13 @@ Whilst the other biomes in the game are recognisable to their real life counterp
 
 Using distinctively shaped ice structures in the level could invoke similar responses of wonder and novelty in players of the New Zealand level.
 
-## Second Example
+## Ishgard - Final Fantasy XIV: A Realm Reborn
+notes to be organised:
+- this inspired the setting to be fantasy before the ice spread across nz
+- a nic
+
+## Shadow Cursed Lands - BG3
+notes to be organised:
+- this forms the narrative for how new zealand ended up this way - a magical curse
+- uses thematic fantasy shadow enemies. our levels could use an ice themed version of this!
+
