@@ -90,15 +90,23 @@ This creates a narrative and gameplay choice. Does the player finish the job, ki
 
 The player gets to choose what they think is right, giving the hero a personality and making the story more immersive.
 
+## Motives
+
+- player told ice curse getting worse by mentor
+- does player find out the motive behind the ice curse?
+
 ## Tying it all up
 
-The final fight of the level is a arena showdown with the sorceres ice golem, Gelacavea. The player toils with the golem, eventually getting the golem to a badly injured state (~15% health, in gameplay terms). The player sees the glowing ice shard atop the creatures back shatter. Its eyes soften, it kneels down and begs the player to wait. It explains that there is a flaw in the spell that give it life - the ice shard the player just shattered was how it recieved instruction from the sorcerer. It has free will and wants revenge, it feels remorse for those affected by the ice curse and wants a hand in the  fight upcoming. It understands the player might not trust it, but is rooting for the player either way.
+The story starts with a very short act 1. It shows the player trudging through the newly cursed lands. A blizzard storms on, no signs of life are found.
+After a short walk, they fortunately find their way to the hot springs. A small commune of surviving humans welcome them to one of the last civilisations in new Zealand.
+
+The story cuts ahead to the player becoming a folk hero in the now hot springs village. They have made a name for themselves slaying the ice beasts that lurk beyond the palisades around the village. There's a problem, however. They are informed by the village leader that all evidence suggests ice curse is only getting more powerful over time. They 'must slay the source soon, lest they never get to see the ice thaw'.
+
+The hero heads out into the worst of the blizzard, with a suspiciously familiar route from the start of the level. They slay a few more beasts on the way to the mountainside tower. They eventually reach the bridge to the sorcers tower. There is a final blockade in the way to fighting the sorcerer, a personal guardian that stands stalwart on the bridge,the sorceres ice golem - Gelacavea
+
+The final fight of the level is a arena showdown with Gelacavea. The player toils with the golem, eventually getting the golem to a badly injured state (~15% health, in gameplay terms). The player sees the glowing ice shard atop the creatures back shatter. Its eyes soften, it kneels down and begs the player to wait. It explains that there is a flaw in the spell that give it life - the ice shard the player just shattered was how it recieved instruction from the sorcerer. It has free will and wants revenge, it feels remorse for those affected by the ice curse and wants a hand in the  fight upcoming. It understands the player might not trust it, but is rooting for the player either way.
 
 The player is given a dialogue option to either take or sever the hand. Should they take the hand of the ice golem, it expresses its jubilation and gives the player its promise it will be there when needed before leaving the level. Severing the hand of the ice golem will have it lower its head and request the player 'uses this gift well.'. They crumble into the snow, only leaving a hand intact - the player finds they are holding a powerul mace, the golems final attempt to help the adventurer in the battle to come.
-
-
-
-The player chooses.
 
 
 
