@@ -51,6 +51,13 @@ New Vegas balances player freedom
 - A note. Ties the player in to the story, gives them a name to look out for
 - Open level, closed story. The level can be explored in various ways, but there is always an intended path that the player is tethered to.
 
+# ULTRAKILL LEVEL
+
+- Basically level changes at a certain point and goes all spooky
+- Great way to show the shock of the ice curse, unexpected
+- Maybe The players old home is frozen over, gives incentive to quickly find a new home.
+- Shows the threat of the BBEG
+
 
 # Bibliography
 Fallout Wiki Contributors (2024). Mojave Express delivery order. [online] Fallout Wiki. Available at: https://fallout.fandom.com/wiki/Mojave_Express_delivery_order_(6_of_6) [Accessed 3 Feb. 2026].
