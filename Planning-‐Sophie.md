@@ -44,7 +44,13 @@ The Shadow Cursed lands represent a place devestated by a curse, using its visua
 <img width="825" height="464" alt="image" src="https://github.com/user-attachments/assets/671aee87-9835-4fac-b645-a7e0c048af4b" />
 The picture above shows one of the combats in the region, where the player is defending an allies portal from shadow-cursed zombies. Many of these zombies have their previous faction in their name and are still wearing their armour. Shadow-Cursed Harpers show up in the fight above. Just by giving these zombies a different name and appearance, it tells a narrative of members of the friendly Harpers faction getting lost within the curse and becoming the twisted undead they were once fighting against.
 
-This inspired the story of the ice levels, 
+
+# Narrative Design
+
+Taking inspiration from the settings and narratives in the inspirations above, the levels would be a fantasy tale that revolves around an ice curse taking over, along with the original idea of hot springs being pockets of life / nature being a safe haven in the hostile world.
+
+To shape these concepts into an full narrative
+
 
 # Bibliography
 
