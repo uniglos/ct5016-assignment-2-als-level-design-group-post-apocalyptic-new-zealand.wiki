@@ -88,6 +88,18 @@ The Threshold guardian - the ice golem - weakened from the fight, steps back and
 
 This creates a narrative and gameplay choice. Does the player finish the job, killing the golem and looting a better weapon for the upcoming fight? Or do they take the chance and potentially gain a powerful ally in the upcoming fight.
 
+The player gets to choose what they think is right, giving the hero a personality and making the story more immersive.
+
+## Tying it all up
+
+The final fight of the level is a arena showdown with the sorceres ice golem, Gelacavea. The player toils with the golem, eventually getting the golem to a badly injured state (~15% health, in gameplay terms). The player sees the glowing ice shard atop the creatures back shatter. Its eyes soften, it kneels down and begs the player to wait. It explains that there is a flaw in the spell that give it life - the ice shard the player just shattered was how it recieved instruction from the sorcerer. It has free will and wants revenge, it feels remorse for those affected by the ice curse and wants a hand in the  fight upcoming. It understands the player might not trust it, but is rooting for the player either way.
+
+The player is given a dialogue option to either take or sever the hand. Should they take the hand of the ice golem, it expresses its jubilation and gives the player its promise it will be there when needed before leaving the level. Severing the hand of the ice golem will have it lower its head and request the player 'uses this gift well.'. They crumble into the snow, only leaving a hand intact - the player finds they are holding a powerul mace, the golems final attempt to help the adventurer in the battle to come.
+
+
+
+The player chooses.
+
 
 
 
