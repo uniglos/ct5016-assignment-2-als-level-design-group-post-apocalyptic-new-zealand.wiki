@@ -80,6 +80,16 @@ Taking inspiration from the fantasy setting, elementals or golems - living const
 
 This can be scaled up to be one of the Threshold Guardians between acts of the story. The shadow will likely have a base of operations, so this golem could serve as the final blockade as the hero continues on their path to stopping the curse.
 
+## Giving player agency
+
+The player should get some agency over the story. Whilst the structure remains the same, having at least one big choice in the level that impacts the narrative would help make the level replayable as each route can be explored in several playthroughs. Perhaps this would be a chance to turn the 'hat' of a character.
+
+The Threshold guardian - the ice golem - weakened from the fight, steps back and raises its hands. It explains that the chunk of glowing ice that just got shattered was what gave the shadow control over the golems actions. The golem, now having free will, wants to aid the hero in their journey to get its own personal revenge along the way.
+
+This creates a narrative and gameplay choice. Does the player finish the job, killing the golem and looting a better weapon for the upcoming fight? Or do they take the chance and potentially gain a powerful ally in the upcoming fight.
+
+
+
 
 # Bibliography
 
