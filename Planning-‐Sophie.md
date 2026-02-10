@@ -97,8 +97,9 @@ The player gets to choose what they think is right, giving the hero a personalit
 
 ## Tying it all up
 
-The story starts with a very short act 1. It shows the player trudging through the newly cursed lands. A blizzard storms on, no signs of life are found.
-After a short walk, they fortunately find their way to the hot springs. A small commune of surviving humans welcome them to one of the last civilisations in new Zealand.
+The story starts with a very short act 1. It shows the player trudging through the newly cursed lands. A blizzard storms on, no signs of life are found. The environment tells the story of a nation unprepared. The bodies of the dead, not given a chance to rot and still garbed in summer clothes are frequently seen encased in ice or partially buried beneath snow. There is a short stealth segment to introduce the player to the lesser snow golems that are found finishing off anyone who survived.
+
+After they survive their first encounter, they fortunately find their way to the hot springs near frozen to death. A small commune of surviving humans welcome them to one of the last civilisations in new Zealand.
 
 The story cuts ahead to the player becoming a folk hero in the now hot springs village. They have made a name for themselves slaying the ice beasts that lurk beyond the palisades around the village. There's a problem, however. They are informed by the village leader that all evidence suggests ice curse is only getting more powerful over time. They 'must slay the source soon, lest they never get to see the ice thaw'.
 
