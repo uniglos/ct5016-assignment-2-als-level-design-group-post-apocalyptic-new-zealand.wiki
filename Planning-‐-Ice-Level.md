@@ -26,12 +26,28 @@ Whilst the other biomes in the game are recognisable to their real life counterp
 Using distinctively shaped ice structures in the level could invoke similar responses of wonder and novelty in players of the New Zealand level.
 
 ## Ishgard - Final Fantasy XIV: A Realm Reborn
-notes to be organised:
-- this inspired the setting to be fantasy before the ice spread across nz
-- architecture is really nice and will be used in the levls
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e2c867aa-885d-4853-b91e-a905fada259f" />
+
+Ishgard is a giant city in the frozen region of Coerthas. Built to withstand the cold around. Its architecture is gothic; Giant stone halls and catherdrals along with it being built atop a sharp cliff gives the city a unique silhouette.
+
+Ishgard introduced the concept of having the world the levels take place in be a fantasy setting rather than modern-day before the apocalypse occurred.
 
 ## Shadow Cursed Lands - BG3
+<img width="1200" height="604" alt="image" src="https://github.com/user-attachments/assets/e297307a-0bd4-4778-8eeb-4d14ea4c8388" />
+
 notes to be organised:
 - this forms the narrative for how new zealand ended up this way - a magical curse
 - uses thematic fantasy shadow enemies. our levels could use an ice themed version of this!
 
+The Shadow Cursed lands represent a place devestated by a curse, using its visual design, environmental storytelling and combat encounters to show how the local region has been corrupted into a vicious cycle of pain and torment. 
+
+<img width="825" height="464" alt="image" src="https://github.com/user-attachments/assets/671aee87-9835-4fac-b645-a7e0c048af4b" />
+The picture above shows one of the combats in the region, where the player is defending an allies portal from shadow-cursed zombies. Many of these zombies have their previous faction in their name and are still wearing their armour. Shadow-Cursed Harpers show up in the fight above. Just by giving these zombies a different name and appearance, it tells a narrative of members of the friendly Harpers faction getting lost within the curse and becoming the twisted undead they were once fighting against.
+
+This inspired the story of the ice levels, 
+
+# Bibliography
+
+bg3.wiki (2025). Shadow-Cursed Harper - bg3.wiki. [online] Baldur’s Gate 3 Wiki. Available at: https://bg3.wiki/wiki/Shadow-Cursed_Harper [Accessed 10 Feb. 2026].
+
+‌
