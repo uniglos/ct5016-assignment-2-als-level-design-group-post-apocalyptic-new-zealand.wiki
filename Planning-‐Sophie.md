@@ -123,6 +123,7 @@ The level has 4 main zones.
 3. The blizzard-torn cliffs, a dangerous weathered mountain path that has many combat encounters (1 Minute & 15 seconds)
 4.) Zenith bridge, a giant bridge suspended in the mountains that is home to the levels miniboss. (1 Minute & 15 seconds)
 
+This could be too much to cover in a 5 minute scope
 
 ## Medium level - level design
 ## High level - environmental storytelling 
