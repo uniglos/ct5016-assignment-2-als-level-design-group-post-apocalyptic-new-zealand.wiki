@@ -69,6 +69,17 @@ As the level is post-apocalyptic, it will atleast partially be set in Act 2. Thi
 
 A return to the ordinary world in Act 3 could mean many things. The shadow will be defeated, and the world will improve as a result. In a 'good' ending the ice begins to thaw, the hot springs are no longer required for nature and civilisation to return to the land as the curse is broken. The hero will change too, revered as a hero for bringing an end to the apocalypse.
 
+## Adding Side Characters
+
+There are far more than two people involved or affected by the curse. The player will likely encounter the dead, encrusted in crystalline ice or buried in thick snow, but living enemies are essential for tension and gameplay. 
+
+<img width="640" height="902" alt="image" src="https://github.com/user-attachments/assets/e935bd65-15c0-4da0-9b92-b9b06d9f2c55" />
+
+
+Taking inspiration from the fantasy setting, elementals or golems - living consturcts of the element they represent - are a very common trope. Above is a screenshot of an ice golem from Guild Wars 2. This type of enemy fits the setting well - a beautiful but deadly ice structure that blocks the player.
+
+This can be scaled up to be one of the Threshold Guardians between acts of the story. The shadow will likely have a base of operations, so this golem could serve as the final blockade as the hero continues on their path to stopping the curse.
+
 
 # Bibliography
 
