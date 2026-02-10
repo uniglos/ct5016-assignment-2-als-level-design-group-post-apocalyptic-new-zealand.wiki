@@ -32,7 +32,7 @@ Using distinctively shaped ice structures in the level could invoke similar resp
 
 Ishgard is a giant city in the frozen region of Coerthas. Built to withstand the cold around. Its architecture is gothic; Giant stone halls and catherdrals along with it being built atop a sharp cliff gives the city a unique silhouette.
 
-Ishgard introduced the concept of having the world the levels take place in be a fantasy setting rather than modern-day before the apocalypse occurred.
+Ishgard introduced the concept of having the world the levels take place in be a fantasy setting rather than modern-day before the apocalypse occurred. It being atop a cliff matches well with the New Zealand setting the level takes place in.
 
 ## Shadow Cursed Lands - BG3
 <img alt="image" src="https://github.com/user-attachments/assets/e297307a-0bd4-4778-8eeb-4d14ea4c8388" />
@@ -67,7 +67,7 @@ The hero of this story is opposed to the villain, so is likely a victim of the c
 
 As the level is post-apocalyptic, it will atleast partially be set in Act 2. This is where the story crosses a threshold, the world changes to the 'special world' - the Ice curse takes hold - and the hero's fate to go on the journey is set.
 
-A return to the ordinary world in Act 3 could mean many things. The shadow will be defeated, and the world will likely improve as a result. The ice begins to thaw, the hot springs are no longer required for nature and civilisation to return to the land.
+A return to the ordinary world in Act 3 could mean many things. The shadow will be defeated, and the world will improve as a result. In a 'good' ending the ice begins to thaw, the hot springs are no longer required for nature and civilisation to return to the land as the curse is broken. The hero will change too, revered as a hero for bringing an end to the apocalypse.
 
 
 # Bibliography
