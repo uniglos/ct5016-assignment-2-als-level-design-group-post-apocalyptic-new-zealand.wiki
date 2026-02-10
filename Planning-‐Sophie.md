@@ -58,6 +58,10 @@ characters.
 
 The ice curse had to have had an origin. The shadow, the main villain of this story, could be the person who started the curse. In a fantasy setting, this could be many things - a powerful wizard, a magical beast or even a vengeful god. The shadow doesn't necessarily show up often if at all, but the consequences of their actions are a constant test and reminder of their power and threat to the player.
 
+## Creating the Hero
+
+The hero of this story is opposed to the villain, so is likely a victim of the curse. If the game uses a 12-act Hero's Journey structure, the very start of the hero's story would be status quo. This means that, whether it was before the game or not, they likely had a usual life before the curse and is oblivious to the upcoming curse and subsequent adventure.
+
 
 
 
