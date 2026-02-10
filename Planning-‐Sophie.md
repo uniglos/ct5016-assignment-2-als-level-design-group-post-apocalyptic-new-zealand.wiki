@@ -109,6 +109,39 @@ The final fight of the level is a arena showdown with Gelacavea. The player toil
 
 The player is given a dialogue option to either take or sever the hand. Should they take the hand of the ice golem, it expresses its jubilation and gives the player its promise it will be there when needed before leaving the level. Severing the hand of the ice golem will have it lower its head and request the player 'uses this gift well.'. They crumble into the snow, only leaving a hand intact - the player finds they are holding a powerul mace, the golems final attempt to help the adventurer in the battle to come.
 
+## Reworking the narrative - a fresh idea
+
+The problem with the story currently is that it doesn't show the intial shock and contrast between New Zealand before and after the Ice curse. The player doesnt get to see the water reflecting mountains before its all frozen over, their home before the hot springs village is unknown and so is their story.
+
+Taking more inspiration from the ULTRAKILL analysis, perhaps the player backtracks through an area they travelled through just a few minutes ago before the curse took over. This would make the world feel much more dangerous - the player is just a citizen who will likely fall victim to the curse just as quick as the rest.
+
+Combining this new idea with the agency and mentor of the hero from the old one creates a traditional storyline where, whilst powerless at the start of the level, the hero is thrust into a journey with a purpose and has choice over how they complete it.
+
+***
+**Level 1**
+
+The player walks through their home, a sprawling stone city standing tall in the beautiful mountainscape of a fantasy New Zealand. They can eavesdrop on the locals discussing their plans for the upcoming summer. Then, everything quickly shifts. Clouds swallow the sunlight, the air becomes frigid, the wind starts whistling. In a few moments an blizzard causes havoc and the player is swept of their feet by the winds, falling down to a lower alleyway in the city.
+
+Part two of the level begins as the ice curse is taking over. Hazardous frozen ize crystals are forming, giant thudding footsteps are heard chasing after screams that get less and less frequent. The player must keep moving, lest they get trapped and slowly freeze in the alley they are trapped in. They must traverse the claustrophobic area whilst avoiding the sprouting ice crystals others have been trapped within.
+
+They get to a more open market area, and come face to face with one of the sources they heard causing the carnage for the first time. A large snow abomination, bludgeoning and crushing a few villagers the player is powerless to save, begins searching for more victims. Every other exit to the market, including the one they came through is now an impassse, either frozen or guarded. The player must sneak their way through the market stalls to escape. The player grabs a shiv on the floor of a weapons stand, but they shake their head - this is not enough to pierce the compact body of the golem.
+
+The level ends with the player getting spotted by the golem, but as it charges to them they are saved by a ice mage who freezes the golem before it can cause harm. He quickly begs the player to listen, he explains that despite his dominion over ice magic he had no part in this. Despite this, they know well that they will never be trusted by the town again. They suggest that only the player, an obvious victim of the attack, can gather support and stop the other mage who really caused this. They promise to help, but understand if the player doesn't trust them.
+
+The player now gets their choice - should they trust the mage, they express gratitude and explain that they must go into hiding as the scapegoat for the attack. They swear an oath that, when the time comes, they will appear in combat against the  when the player needs them most. Should the player choose violence, the shiv they found thuds into the chest of the ice mage. Their face contorts into a pained grimace, but it shifts into a face of remorse and grief. He laments that he should have seen this coming, but insists player must find the true culprit and kill them to end the curse.
+
+This is where level 2 will explore the journey to defeating the shadow, the impact the player has on the world afterwards and the impact of their stab or spare decision in this level.
+
+
+
+
+
+
+
+
+
+
+
 # Level Design
 
 Narrative defined, the level can begin to be made.
