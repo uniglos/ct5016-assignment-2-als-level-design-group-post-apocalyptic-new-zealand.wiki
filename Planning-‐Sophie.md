@@ -49,7 +49,14 @@ The picture above shows one of the combats in the region, where the player is de
 
 Taking inspiration from the settings and narratives in the inspirations above, the levels would be a fantasy tale that revolves around an ice curse taking over, along with the original idea of hot springs being pockets of life / nature being a safe haven in the hostile world.
 
-To shape these concepts into an full narrative
+To shape these concepts into an full narrative, the Hero's journey and other storytelling devices can be used to create a compelling storyline and 
+characters.
+
+## Crafting a villian
+
+The ice curse had to have had an origin. The shadow, the main villain of this story, could be the person who started the curse. In a fantasy setting, this could be many things - a powerful wizard, a magical beast or even a vengeful god. The shadow doesn't necessarily show up often if at all, but the consequences of their actions are a constant test and reminder of their power and threat to the player.
+
+
 
 
 # Bibliography
