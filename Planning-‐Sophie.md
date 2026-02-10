@@ -63,6 +63,11 @@ The ice curse had to have had an origin. The shadow, the main villain of this st
 The hero of this story is opposed to the villain, so is likely a victim of the curse. If the game uses a 12-act Hero's Journey structure, the very start of the hero's story would be status quo. This means that, whether it was before the game or not, they likely had a usual life before the curse and is oblivious to the upcoming curse and subsequent adventure.
 
 
+## What occurs in this level
+
+<img width="500" height="228" alt="image" src="https://github.com/user-attachments/assets/9af263e6-012b-4791-a924-6b4c3aa1e949" />
+
+As the level is post-apocalyptic, it will atleast partially be set in Act 2. This is where the story crosses a threshold, the world changes to the 'special world' and the hero's fate to go on the journey is set.
 
 
 # Bibliography
