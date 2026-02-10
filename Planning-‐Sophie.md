@@ -109,7 +109,23 @@ The final fight of the level is a arena showdown with Gelacavea. The player toil
 
 The player is given a dialogue option to either take or sever the hand. Should they take the hand of the ice golem, it expresses its jubilation and gives the player its promise it will be there when needed before leaving the level. Severing the hand of the ice golem will have it lower its head and request the player 'uses this gift well.'. They crumble into the snow, only leaving a hand intact - the player finds they are holding a powerul mace, the golems final attempt to help the adventurer in the battle to come.
 
+# Level Design
 
+Narrative defined, the level can begin to be made.
+
+## Low level - Structure
+
+The level has 4 main zones. 
+1. The prelude, an isolated and disorienting frozen valley with a stealth segment towards the end
+2. The hot springs village, a safe haven to talk to villagers and prepare for the journey ahead.
+3. The blizzard-torn cliffs, a dangerous weathered mountain path that has many combat encounters
+4.) Zenith bridge, a giant bridge suspended in the mountains that is home to the levels miniboss.
+
+
+## Medium level - level design
+## High level - environmental storytelling 
+
+The goals with the environmental storytelling can vary: creating atmosphere, suggesting paths, creating warnings or giving unvoiced stories a chance to be heard and let the player feel smart about finding them.
 
 
 # Bibliography
