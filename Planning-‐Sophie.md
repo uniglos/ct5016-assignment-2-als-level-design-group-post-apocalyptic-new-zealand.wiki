@@ -160,6 +160,8 @@ The sunny town is given a small amount of time to represent the whole town befor
 
 Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant hexagonal market. The centre of the circle has a giant rock-based water feature adorned with sculptures. It drains into a shallow pool some of the citizens are cooling off in, as well as 4 small underfoot streams that follow the 3 exits to the market.
 
+<img width="843" height="596" alt="Pre-Blizzard Market" src="https://github.com/user-attachments/assets/203c8efd-331b-4e2a-9ba8-59a3acadd89d" />
+
 The centrepiece was made a volcanic hot spring, drawing inspiration from the level's real world setting. A benefit of this choice is making the location more unique compared to the common medieval market level setting used in RPG games. Alongside the centrepiece is a mountain and a tavern to help players orient themselves as the layout has 3 lines of symmetry
 
 
