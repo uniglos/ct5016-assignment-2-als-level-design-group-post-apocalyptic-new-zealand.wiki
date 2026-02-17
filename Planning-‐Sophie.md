@@ -154,9 +154,13 @@ This level has 3 main zones. Splitting these zones into playtime allowance
 
 ## Medium level - level design
 
-The sunny town is given a small amount of time to represent the whole town before the blizzard and what life was like beforehand. This could take place in the same market as the last part of the section. This also draws inspiration from the ULTRAKILL level, using the contrasting states of the market to show how quickly the town is devastated. This could also save development time as the same area is reused
+The sunny town is given a small amount of time to represent the whole town before the blizzard and what life was like beforehand. This could take place in the same market as the last part of the section. This also draws inspiration from the ULTRAKILL level, using the contrasting states of the market to show how quickly the town is devastated. This could also save development time as the same area is reused.
 
-Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant circular market. The centre of the circle has 
+### Market First Draft
+
+Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant circular market. The centre of the circle has a giant rock-based water feature adorned with sculptures. It drains into a shallow pool some of the citizens are cooling off in, as well as 4 small underfoot streams that follow the 3 exits to the market.
+
+The centerpiece was made a volcanic hot spring, drawing inspiration from the level's real world setting. A benefit of this choice is making the location more unique compared to the common medieval market level setting used in RPG games.
 
 
 ## High level - environmental storytelling 
