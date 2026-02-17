@@ -148,13 +148,13 @@ Narrative defined, the level can begin to be made.
 The level has a lot to cover in the required 5 minute playtime. The sections of the level should have a planned time for an average playthrough.
 
 This level has 3 main zones. Splitting these zones into playtime allowance
-1. The sunny market. This could be a short segment or even a cutscene (30 seconds)
-2. The alleyway, a section that quickly teaches the games mechanics and establishes the feel and theme of the game. (2 minutes)
-3. The blizzard-torn market, the final stealth section and desicion with the mage (2 minutes & 30 seconds)
+1. The sunny market, a cutscene that breifly shows the pre-blizzard market square (30 seconds)
+2. The lower path, a section that quickly teaches the games mechanics and establishes the feel and theme of the game. (2 minutes)
+3. The blizzard-torn market, the final stealth section taking place in the first market and has the decision with the mage (2 minutes & 30 seconds)
 
 ## Medium level - level design
 
-The sunny town is given a small amount of time to represent the whole town before the blizzard and what life was like beforehand. This could take place in the same market as the last part of the section. This also draws inspiration from the ULTRAKILL level, using the contrasting states of the market to show how quickly the town is devastated. This could also save development time as the same area is reused.
+The sunny town is given a very small amount of time to represent the whole town before the blizzard and what life was like beforehand. This draws inspiration from the ULTRAKILL level, using the contrasting states of the market to show how quickly the town is devastated. This could also save development time as the same area is reused.
 
 ### Market First Draft
 
