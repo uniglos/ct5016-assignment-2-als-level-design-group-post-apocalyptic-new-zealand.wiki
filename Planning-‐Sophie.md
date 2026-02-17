@@ -11,6 +11,10 @@ This inspires the layout of the level - the player starts trekking along a concr
 
 # Gathering Reference and Inspiration
 
+## New Zealand
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/ce991c14-7471-4bb2-97da-e7783119e62d" />
+
+
 ## Ice Spikes biome - Minecraft
 
 Minecraft is a open sandbox game built around exploration. The player can traverse an essentially infinite world, finding familiar biomes such as Forests, Deserts and Oceans. A much rarer biome is the Ice spikes, inspired by rare natural phenomena that cause giant ice structures to populate an otherwise plain snow desert. They match the otherworldly frozen setting used for the ice level concept.
@@ -135,15 +139,6 @@ The player now gets their choice - should they trust the mage, they express grat
 This is where level 2 will explore the journey to defeating the shadow, the impact the player has on the world afterwards and the impact of their stab or spare decision in this level.
 
 
-
-
-
-
-
-
-
-
-
 # Level Design
 
 Narrative defined, the level can begin to be made.
@@ -153,13 +148,15 @@ Narrative defined, the level can begin to be made.
 The level has a lot to cover in the required 5 minute playtime. The sections of the level should have a planned time for an average playthrough.
 
 This level has 3 main zones. Splitting these zones into playtime allowance
-1. The sunny town. This could be a short segment or even a cutscene (30 seconds)
+1. The sunny market. This could be a short segment or even a cutscene (30 seconds)
 2. The alleyway, a section that quickly teaches the games mechanics and establishes the feel and theme of the game. (2 minutes)
 3. The blizzard-torn market, the final stealth section and desicion with the mage (2 minutes & 30 seconds)
 
 ## Medium level - level design
 
-T
+The sunny town is given a small amount of time to represent the whole town before the blizzard and what life was like beforehand. This could take place in the same market as the last part of the section. This also draws inspiration from the ULTRAKILL level, using the contrasting states of the market to show how quickly the town is devastated. This could also save development time as the same area is reused
+
+Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant circular market. The centre of the circle has 
 
 
 ## High level - environmental storytelling 
