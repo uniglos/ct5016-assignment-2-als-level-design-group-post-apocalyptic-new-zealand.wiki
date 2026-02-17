@@ -170,7 +170,9 @@ The centrepiece was made a volcanic hot spring, drawing inspiration from the lev
 
 Starting a whitebox in Unreal shows that there will not be room between the stalls and buildings to hide in, so these need to be moved closer to the center
 
+### Alleyway
 
+Shimmy mechanic over the mountains
 
 ## High level - environmental storytelling 
 
