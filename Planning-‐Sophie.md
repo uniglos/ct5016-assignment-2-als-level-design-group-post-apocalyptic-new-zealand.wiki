@@ -158,9 +158,9 @@ The sunny town is given a small amount of time to represent the whole town befor
 
 ### Market First Draft
 
-Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant circular market. The centre of the circle has a giant rock-based water feature adorned with sculptures. It drains into a shallow pool some of the citizens are cooling off in, as well as 4 small underfoot streams that follow the 3 exits to the market.
+Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant hexagonal market. The centre of the circle has a giant rock-based water feature adorned with sculptures. It drains into a shallow pool some of the citizens are cooling off in, as well as 4 small underfoot streams that follow the 3 exits to the market.
 
-The centerpiece was made a volcanic hot spring, drawing inspiration from the level's real world setting. A benefit of this choice is making the location more unique compared to the common medieval market level setting used in RPG games.
+The centerpiece was made a volcanic hot spring, drawing inspiration from the level's real world setting. A benefit of this choice is making the location more unique compared to the common medieval market level setting used in RPG games. Alongside the centrepiece is a mountain and a tavern to help players orient themselves as the layout has 3 s
 
 
 ## High level - environmental storytelling 
