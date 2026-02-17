@@ -115,7 +115,7 @@ The player is given a dialogue option to either take or sever the hand. Should t
 
 ## First Draft Issues
 
-The problem with the story currently is that it doesn't show the initial shock and contrast between New Zealand before and after the Ice curse. The player doesn't get to see the water reflecting mountains before its all frozen over, their home before the hot springs village is unknown and so is their story.
+The problem with the story currently is that it doesn't show the initial shock and contrast between New Zealand before and after the Ice curse. The player doesn't get to see the water reflecting mountains before its all frozen over; their home before the hot springs village is unknown and so is their story.
 
 Taking more inspiration from the ULTRAKILL analysis, perhaps the player backtracks through an area they travelled through just a few minutes ago before the curse took over. This would make the world feel much more dangerous - the player is just a citizen who will likely fall victim to the curse just as quick as the rest.
 
@@ -130,7 +130,7 @@ The player walks through their home, a sprawling stone city standing tall in the
 
 Part two of the level begins as the ice curse is taking over. Hazardous frozen ize crystals are forming, giant thudding footsteps are heard chasing after screams that get less and less frequent. The player must keep moving, lest they get trapped and slowly freeze in the alley they are trapped in. They must traverse the claustrophobic area whilst avoiding the sprouting ice crystals others have been trapped within.
 
-They get to a more open market area, and come face to face with one of the sources they heard causing the carnage for the first time. A large snow abomination, bludgeoning and crushing a few villagers the player is powerless to save, begins searching for more victims. Every other exit to the market, including the one they came through is now an impassse, either frozen or guarded. The player must sneak their way through the market stalls to escape. The player grabs a shiv on the floor of a weapons stand, but they shake their head - this is not enough to pierce the compact body of the golem.
+They get to a more open market area, and come face to face with one of the sources they heard causing the carnage. A large snow abomination bludgeons and freezes a few villagers the player is powerless to save, then begins searching for more victims. Every other exit to the market, including the one they came through is now an impasse, either frozen or blocked by debris. The player must sneak their way through the market stalls to escape. The player grabs a shiv on the floor of a weapons stand, but they shake their head - this is not enough to pierce the compact body of the golem.
 
 The level ends with the player getting spotted by the golem, but as it charges to them they are saved by a ice mage who freezes the golem before it can cause harm. He quickly begs the player to listen, he explains that despite his dominion over ice magic he had no part in this. Despite this, they know well that they will never be trusted by the town again. They suggest that only the player, an obvious victim of the attack, can gather support and stop the other mage who really caused this. They promise to help, but understand if the player doesn't trust them.
 
@@ -168,11 +168,11 @@ The centrepiece was made a volcanic hot spring, drawing inspiration from the lev
 <img width="1720" height="1392" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/6c6940f4-918f-4fda-bde8-f1eec9ceadc6" />
 
 
-Starting a whitebox in Unreal shows that there will not be room between the stalls and buildings to hide in, so these need to be moved closer to the center
+Starting a whitebox in Unreal shows that there will not be room between the stalls and buildings to hide in, so these need to be moved closer to the center.
 
 ### Alleyway
 
-Shimmy mechanic over the mountains
+TODO: Going to change alleyway to a mountain path. This lets a Shimmy mechanic over the mountains
 
 ## High level - environmental storytelling 
 
