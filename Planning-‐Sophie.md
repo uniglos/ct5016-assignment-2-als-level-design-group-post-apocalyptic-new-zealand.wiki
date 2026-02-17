@@ -150,17 +150,18 @@ Narrative defined, the level can begin to be made.
 
 ## Low level - Structure
 
-The level has alot to cover in the roughly 5 minute playtime. The sections of the level should have a planned time for an average playthrough.
+The level has a lot to cover in the required 5 minute playtime. The sections of the level should have a planned time for an average playthrough.
 
-The level has 4 main zones. 
-1. The prelude, an isolated and disorienting frozen valley with a stealth segment towards the end. (1 Minute)
-2. The outskirts of the hot springs village, a safe haven to talk to villagers and prepare for the journey ahead. (30 seconds, should be a small section near the gate to save time creating and playing this area)
-3. The blizzard-torn cliffs, a dangerous weathered mountain path that has many combat encounters (1 Minute & 15 seconds)
-4.) Zenith bridge, a giant bridge suspended in the mountains that is home to the levels miniboss. (1 Minute & 15 seconds)
-
-This could be too much to cover in a 5 minute scope
+This level has 3 main zones. Splitting these zones into playtime allowance
+1. The sunny town. This could be a short segment or even a cutscene (30 seconds)
+2. The alleyway, a section that quickly teaches the games mechanics and establishes the feel and theme of the game. (2 minutes)
+3. The blizzard-torn market, the final stealth section and desicion with the mage (2 minutes & 30 seconds)
 
 ## Medium level - level design
+
+T
+
+
 ## High level - environmental storytelling 
 
 The goals with the environmental storytelling can vary: creating atmosphere, suggesting paths, creating warnings or giving unvoiced stories a chance to be heard and let the player feel smart about finding them.
