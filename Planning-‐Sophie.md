@@ -164,6 +164,13 @@ Before the blizzard, the market was a bustling trade centre with grocery and art
 
 The centrepiece was made a volcanic hot spring, drawing inspiration from the level's real world setting. A benefit of this choice is making the location more unique compared to the common medieval market level setting used in RPG games. Alongside the centrepiece is a mountain and a tavern to help players orient themselves as the layout has 3 lines of symmetry
 
+<img width="954" height="627" alt="image" src="https://github.com/user-attachments/assets/e7352c7d-2f13-4022-9d5d-a48d1f5645c0" />
+<img width="1720" height="1392" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/6c6940f4-918f-4fda-bde8-f1eec9ceadc6" />
+
+
+Starting a whitebox in Unreal shows that there will not be room between the stalls and buildings to hide in, so these need to be moved closer to the center
+
+
 
 ## High level - environmental storytelling 
 
