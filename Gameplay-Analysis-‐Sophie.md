@@ -69,13 +69,13 @@ The whole of 1-1 and 1-2 is unusually peaceful for such a violent game. Combat i
 1-2  suddenly changes after the player encounters the burning corridor above. The music is cut, the enemies are already dead before the player gets there.
 
 ![20260220164411_1](https://github.com/user-attachments/assets/9f4e5810-4575-4b93-9687-8d1212d1ae92)
-After turning the corridor, the levels title appears as the new appearance of limbo reveals itself.
+After turning the corridor, the levels title appears as the new appearance of limbo reveals itself. The level is on fire, the sky is on fire and a new enemy - fittingly using a flamethrower - chase after the player.
 
 
-- Basically level changes at a certain point and goes all spooky
-- Great way to show the shock of the ice curse, unexpected
-- Maybe The players old home is frozen over, gives incentive to quickly find a new home.
-- Shows the threat of the BBEG
+These levels do a good
+
+The ice level can use a similar before and afr
+
 
 
 # Bibliography
