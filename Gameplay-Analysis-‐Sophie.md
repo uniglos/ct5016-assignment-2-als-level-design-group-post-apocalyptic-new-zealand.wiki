@@ -53,6 +53,25 @@ New Vegas balances player freedom
 
 # ULTRAKILL LEVEL
 
+ULTRAKILL is an extremely fast-paced shooter that emphasises efficiency and styl. The player is usually tasked with mowing down hordes of enemies and speeding through mostly linear levels.
+
+
+## 1-1 and 1-2
+
+These is the first level in the game after the prelude section.  1-2 is a good example of how to make the player uneasy and suprised using the level design.
+
+![20260220163803_1](https://github.com/user-attachments/assets/76667bfb-0486-4b06-a27d-6579b3db8a21)
+![20260220164223_1](https://github.com/user-attachments/assets/36b06ccb-9a61-4cfd-b27e-b4695cfa39ce)
+The whole of 1-1 and 1-2 is unusually peaceful for such a violent game. Combat is infrequent and the walls/ceilings display a peaceful sky.
+
+
+![20260220164401_1](https://github.com/user-attachments/assets/860a205c-1cb5-4c5e-8e7d-2b047088b572)
+1-2  suddenly changes after the player encounters the burning corridor above. The music is cut, the enemies are already dead before the player gets there.
+
+![20260220164411_1](https://github.com/user-attachments/assets/9f4e5810-4575-4b93-9687-8d1212d1ae92)
+After turning the corridor, the levels title appears as the new appearance of limbo reveals itself.
+
+
 - Basically level changes at a certain point and goes all spooky
 - Great way to show the shock of the ice curse, unexpected
 - Maybe The players old home is frozen over, gives incentive to quickly find a new home.
