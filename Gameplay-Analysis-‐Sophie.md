@@ -24,12 +24,6 @@ Even by skimming through, players will likely notice the last word of the first 
 Therefore, by opening and reading the note, the player has been made aware of Primm and indirectly been instructed to travel there.
 
 
-## The Locals
-Questioning the locals of Goodsprings about the man who shot you will also give players a more direct nudge towards the town of Primm. Sunny Smiles, the most friendly member of the town, will teach the player how to shoot guns in a short tutorial segment. Going back to her after this will let the player ask about several topics
-
-to-do: she can talk about the quarry junction and primm if you ask about nearby places, you can directly ask for directions to primm
-
-
 [[Sunny smiles basically tells you to go to primm and you can ask for directiosn]]
 
 ## The Quarry Junction
@@ -43,22 +37,15 @@ Should they admit defeat, the only other main road goes east directly through Pr
 
 ## Conclusion
 
-New Vegas balances player freedom 
-
-
-## What could be used in a Post-Apocalyptic New Zealand level
-
-- A note. Ties the player in to the story, gives them a name to look out for
-- Open level, closed story. The level can be explored in various ways, but there is always an intended path that the player is tethered to.
+New Vegas balances player freedom along with a compelling, mysterious narrative to guide the player towards gameplay and story progression without using literal barriers that limit unusual playstyles such as speedrunning. This approach to level design could be used in this level, where there are quicker alternate routes through the level that are available for experienced players, but these paths are otherwise 
 
 # ULTRAKILL LEVEL
 
 ULTRAKILL is an extremely fast-paced shooter that emphasises efficiency and styl. The player is usually tasked with mowing down hordes of enemies and speeding through mostly linear levels.
 
-
 ## 1-1 and 1-2
 
-These is the first level in the game after the prelude section.  1-2 is a good example of how to make the player uneasy and suprised using the level design.
+These are the first level in the game after the prelude section. 1-2 is a good example of how to make the player uneasy and suprised using the level design.
 
 ![20260220163803_1](https://github.com/user-attachments/assets/76667bfb-0486-4b06-a27d-6579b3db8a21)
 ![20260220164223_1](https://github.com/user-attachments/assets/36b06ccb-9a61-4cfd-b27e-b4695cfa39ce)
@@ -69,14 +56,15 @@ The whole of 1-1 and 1-2 is unusually peaceful for such a violent game. Combat i
 1-2  suddenly changes after the player encounters the burning corridor above. The music is cut, the enemies are already dead before the player gets there.
 
 ![20260220164411_1](https://github.com/user-attachments/assets/9f4e5810-4575-4b93-9687-8d1212d1ae92)
-After turning the corridor, the levels title appears as the new appearance of limbo reveals itself. The level is on fire, the sky is on fire and a new enemy - fittingly using a flamethrower - chase after the player.
+After turning the corridor, the levels title appears as the new appearance of limbo reveals itself. The level is on fire, the sky is on fire and a new enemy - fittingly using a flamethrower - is added in drives and chase after the player.
 
-
-These levels do a good
-
-The ice level can use a similar before and afr
+These levels manage to reuse rooms whilst completely shifting the gameplay and emotions the player feels within a few seconds.  The ice level can use a similar before and after for a main location, where the player gets to see the level before and after.  This was used later in the market section of the game.
 
 
 
 # Bibliography
 Fallout Wiki Contributors (2024). Mojave Express delivery order. [online] Fallout Wiki. Available at: https://fallout.fandom.com/wiki/Mojave_Express_delivery_order_(6_of_6) [Accessed 3 Feb. 2026].
+
+Syl (2020). ULTRAKILL - 1-2 - The Burning World (All Secrets, P Rank, No Deaths). YouTube. Available at: https://www.youtube.com/watch?v=n0a1yk5yFSs [Accessed 19 Feb. 2023].
+
+‌
