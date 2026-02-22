@@ -168,7 +168,21 @@ The centrepiece was made a volcanic hot spring, drawing inspiration from the lev
 <img width="1720" height="1392" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/6c6940f4-918f-4fda-bde8-f1eec9ceadc6" />
 
 
-Starting a whitebox in Unreal shows that there will not be room between the stalls and buildings to hide in, so these need to be moved closer to the center.
+Starting a whitebox in Unreal shows that there will not be room between the stalls and buildings to hide in, so these need to be moved closer to the 
+center.
+
+## More Dynamic
+
+When returning to the market at the end of the level, this layout could be too simple to have an engaging route over than jumping from cover to cover. There are a few changes that could be made to help make this more exciting.
+
+<img width="941" height="787" alt="image" src="https://github.com/user-attachments/assets/64952d93-40d6-4708-a4c3-6da50984fa3d" />
+
+An magical eye in the center of the market would add an aditional enemy to the golem for the player to watch out for. The level now resembles a panopticon, with the eye in the center alerting golem to your location if it spots you. Above is an example of what the eye would see, with the rock formations in the center blocking line of sight with some of the market.
+
+
+
+The level design should be 
+
 
 ### Alleyway
 
