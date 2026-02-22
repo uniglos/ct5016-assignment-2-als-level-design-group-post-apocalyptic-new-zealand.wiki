@@ -189,6 +189,9 @@ The original idea was having the long central part of the map be an Alleyway. Ho
 
 This new design ties together the 'trapped in an apocalypse' feeling the level is intended for with the action-adventure gameplay of traversing difficult and hazardous terrain. Furthermore, a wider view of the destruction as they look down from the mountainside and see the pacific ocean begin to freeze over. A birds-eye view of the chaos below the town will create a much clearer scale of the impact and loss, so this section will pivot to and be refered to as the cliffside section.
 
+<img width="826" height="465" alt="image" src="https://github.com/user-attachments/assets/58ce8f2e-8bb7-40b7-a23c-f68c88458eef" />
+Starting with the cliff and broken path shards, some cave sections could be added to cover the bigger gaps. Some very thin sections of path will use a custom 'shimmy' mechanic where the player slowly sidesteps or grabs their way across a thin ledge, marked in yellow.
+
 
 ## High level - environmental storytelling 
 
