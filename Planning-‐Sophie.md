@@ -179,14 +179,16 @@ When returning to the market at the end of the level, this layout could be too s
 
 An magical eye in the center of the market would add an aditional enemy to the golem for the player to watch out for. The level now resembles a panopticon, with the eye in the center alerting golem to your location if it spots you. Above is an example of what the eye would see, with the rock formations in the center blocking line of sight with some of the market.
 
+This will be returned too once the middle section of the level is done and the mechanics of the game are more established.
 
 
-The level design should be 
 
+### Cliffside section
 
-### Alleyway
+The original idea was having the long central part of the map be an Alleyway. However, drawing more inspiration from the geography of New zealand and the other sources listed before, it could be a mountain path on the outside of the village. This would allow for the enclosed feel of the alleyway idea as the player carefully squeezes across a crumbling trail, made even more difficult from the ice crystals being sprouted from the ongoing blizzard. 
 
-TODO: Going to change alleyway to a mountain path. This lets a Shimmy mechanic over the mountains
+This new design ties together the 'trapped in an apocalypse' feeling the level is intended for with the action-adventure gameplay of traversing difficult and hazardous terrain. Furthermore, a wider view of the destruction as they look down from the mountainside and see the pacific ocean begin to freeze over. A birds-eye view of the chaos below the town will create a much clearer scale of the impact and loss, so this section will pivot to and be refered to as the cliffside section.
+
 
 ## High level - environmental storytelling 
 
