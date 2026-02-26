@@ -158,7 +158,7 @@ The sunny town is given a very small amount of time to represent the whole town 
 
 ### Market First Draft
 
-Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant hexagonal market. The centre of the circle has a giant rock-based water feature adorned with sculptures. It drains into a shallow pool some of the citizens are cooling off in, as well as 4 small underfoot streams that follow the 3 exits to the market.
+_Before the blizzard, the market was a bustling trade centre with grocery and artisan stands. Farmers, winemakers and blacksmiths stands can be found in the outer radius of the giant hexagonal market. The centre of the circle has a giant rock-based water feature adorned with sculptures. It drains into a shallow pool, as well as 3 small underfoot streams that follow the 3 main exits to the market._
 
 <img width="843" height="596" alt="Pre-Blizzard Market" src="https://github.com/user-attachments/assets/203c8efd-331b-4e2a-9ba8-59a3acadd89d" />
 
@@ -191,6 +191,10 @@ This new design ties together the 'trapped in an apocalypse' feeling the level i
 
 <img width="826" height="465" alt="image" src="https://github.com/user-attachments/assets/58ce8f2e-8bb7-40b7-a23c-f68c88458eef" />
 Starting with the cliff and broken path shards, some cave sections could be added to cover the bigger gaps. Some very thin sections of path will use a custom 'shimmy' mechanic where the player slowly sidesteps or grabs their way across a thin ledge, marked in yellow.
+
+<img width="1920" height="1080" alt="Cliffside" src="https://github.com/user-attachments/assets/3521e8a7-32f3-4893-a6c5-7a10a34bd405" />
+The first plan for the rest of this level adds on the latter half of the level. It follows another path with a crumbling wall. As the player follows along, they encounter more of the frost eyes peek through the gaps. They must time their jumps or shimmying across to avoid getting caught.
+
 
 
 ## High level - environmental storytelling 
