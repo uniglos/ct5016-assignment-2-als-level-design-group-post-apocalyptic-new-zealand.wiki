@@ -10,4 +10,8 @@ Due to the large size of the mountain, 2 different landscapes had to be blended 
 
 <img alt="ScreenShot00001" src="https://github.com/user-attachments/assets/63f485ff-a350-4222-ac11-1c2a60286b30" />
 <img alt="ScreenShot00000" src="https://github.com/user-attachments/assets/22b1faa2-8ca4-44d6-9282-b1e3a25e743c" />
-I 
+
+After creating a 'workflow' for making the mountains, the second mountain range and first jumps could be made. The jumps are quite large, and require a sprint and clamber up the side of the next platform. This was done for two reasons - difficulty and conveying scale
+<img alt="ScreenShot00006" src="https://github.com/user-attachments/assets/6fc97c3a-e58f-4e27-abed-89474224e48e" />
+<img alt="ScreenShot00005" src="https://github.com/user-attachments/assets/ed2a2709-c099-48a0-a757-b8711af62297" />
+<img  alt="ScreenShot00007" src="https://github.com/user-attachments/assets/73f26691-5e08-4130-9317-c12498852fe5" />
