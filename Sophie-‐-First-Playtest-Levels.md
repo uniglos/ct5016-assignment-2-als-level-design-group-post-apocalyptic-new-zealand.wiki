@@ -15,3 +15,7 @@ After creating a 'workflow' for making the mountains, the second mountain range 
 <img alt="ScreenShot00006" src="https://github.com/user-attachments/assets/6fc97c3a-e58f-4e27-abed-89474224e48e" />
 <img alt="ScreenShot00005" src="https://github.com/user-attachments/assets/ed2a2709-c099-48a0-a757-b8711af62297" />
 <img  alt="ScreenShot00007" src="https://github.com/user-attachments/assets/73f26691-5e08-4130-9317-c12498852fe5" />
+
+To do the cave sections, the visibility tool was used to cut a hole in the mountain. This has to be covered by thick meshes to avoid showing the empty area behind
+<img width="723" height="589" alt="image" src="https://github.com/user-attachments/assets/6439cba3-8247-47ef-8bea-2d578b69452c" />
+
