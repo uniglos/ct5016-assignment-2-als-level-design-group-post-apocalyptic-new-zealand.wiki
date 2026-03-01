@@ -19,3 +19,11 @@ After creating a 'workflow' for making the mountains, the second mountain range 
 To do the cave sections, the visibility tool was used to cut a hole in the mountain. This has to be covered by thick meshes to avoid showing the empty area behind
 <img width="723" height="589" alt="image" src="https://github.com/user-attachments/assets/6439cba3-8247-47ef-8bea-2d578b69452c" />
 
+The cave geometry was made in a similar way to the outside.
+<img width="1369" height="862" alt="ScreenShot00008" src="https://github.com/user-attachments/assets/61ca5426-cd82-48e4-b0f4-bd170504d7a6" />
+
+For the enemies inside, The guard blueprint was reused and recolored to save time. 2 of these 'ice' guards currently follow simple paths.
+<img width="806" height="647" alt="image" src="https://github.com/user-attachments/assets/f79df61e-d7ae-47ef-b078-aa700571cbd4" />
+<img width="1369" height="862" alt="image" src="https://github.com/user-attachments/assets/79085d27-4e22-44aa-825c-38566c3c2785" />
+
+
