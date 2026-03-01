@@ -16,6 +16,7 @@ After creating a 'workflow' for making the mountains, the second mountain range 
 <img alt="ScreenShot00005" src="https://github.com/user-attachments/assets/ed2a2709-c099-48a0-a757-b8711af62297" />
 <img  alt="ScreenShot00007" src="https://github.com/user-attachments/assets/73f26691-5e08-4130-9317-c12498852fe5" />
 
+## First Cave encounter
 To do the cave sections, the visibility tool was used to cut a hole in the mountain. This has to be covered by thick meshes to avoid showing the empty area behind
 <img width="723" height="589" alt="image" src="https://github.com/user-attachments/assets/6439cba3-8247-47ef-8bea-2d578b69452c" />
 
@@ -26,4 +27,14 @@ For the enemies inside, The guard blueprint was reused and recolored to save tim
 <img width="806" height="647" alt="image" src="https://github.com/user-attachments/assets/f79df61e-d7ae-47ef-b078-aa700571cbd4" />
 <img width="1369" height="862" alt="image" src="https://github.com/user-attachments/assets/79085d27-4e22-44aa-825c-38566c3c2785" />
 
+## Snow
 
+To create the blizzard, a tutorial was used to help change a fountain niagra system into a more suitable snow system.
+<img width="1369" height="862" alt="ScreenShot00010" src="https://github.com/user-attachments/assets/88373f45-4f23-48e9-b1bc-d76f308d3374" />
+
+
+
+#Bibliograpy
+EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
+
+‌
