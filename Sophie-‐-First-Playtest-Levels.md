@@ -125,7 +125,10 @@ Unreal has a fracture system to quickly generate the broken ice fragment. A vari
 <img width="1629" height="468" alt="image" src="https://github.com/user-attachments/assets/e1b4609c-7cf9-4e40-b38a-906d6cd4aadb" />
 Jump damage to this integrity is calculated by getting the players velocity as they hit the floor and dividing its length/1200. This does about 0.31 (31%) on a sprint jump.
 
+<img width="1742" height="507" alt="image" src="https://github.com/user-attachments/assets/772a9902-06d1-4835-a081-1b9c1f6d7404" />
+<img width="1720" height="1392" alt="ScreenShot00000" src="https://github.com/user-attachments/assets/1a2b4abd-9dca-4724-aa6f-e6a8d4e1fff4" />
 
+There is a more accurate variable that stores the velocity from last frame in the player movement code. As the z velocity is set to 0 before the damage calculation is run, this ensures the vertical velocity of the player is accounted for. When the player falls from a few meters height, the platform will take over 1.0 integrity damage and smash instantly vs taking the ~30% from before.
 
 
 #Bibliograpy
