@@ -29,7 +29,7 @@ For the enemies inside, The guard blueprint was reused and recolored to save tim
 <img width="806" height="647" alt="image" src="https://github.com/user-attachments/assets/f79df61e-d7ae-47ef-b078-aa700571cbd4" />
 <img width="1369" height="862" alt="image" src="https://github.com/user-attachments/assets/79085d27-4e22-44aa-825c-38566c3c2785" />
 
-## Snow
+## The Blizzard
 
 To create the blizzard, a tutorial was used to help change a fountain niagra system into a more suitable snow system.
 <img  alt="ScreenShot00010" src="https://github.com/user-attachments/assets/88373f45-4f23-48e9-b1bc-d76f308d3374" />
@@ -100,6 +100,18 @@ The result is shown in the above screenshots as a variable from 0 (fully outdoor
 <img alt="ScreenShot00018" src="https://github.com/user-attachments/assets/f334d463-ae8e-41ae-84bd-03e6cb482b9f" />
 <img alt="ScreenShot00019" src="https://github.com/user-attachments/assets/4d1ac992-e568-4040-ac05-5c81b9e8860f" />
 
+## Fog
+
+A volumetric fog node was added to reduce the visibility outdoors when in blizzards. The density is altered by the same 'indoor percent' variable to slowly increase the effect as the player
+<img width="799" height="455" alt="image" src="https://github.com/user-attachments/assets/e334f797-7ab2-478f-a91c-10620e1a8ad7" />
+
+
+## Final Result
+[Youtube Link](https://youtu.be/CBVbnukKlag)
+
+<img alt="ScreenShot00021" src="https://github.com/user-attachments/assets/2d037559-cf29-418b-a57d-bf566cd917a9" />
+<img alt="ScreenShot00022" src="https://github.com/user-attachments/assets/256b809d-bb56-48d0-9b15-984500005018" />
+<img alt="ScreenShot00023" src="https://github.com/user-attachments/assets/b31c0286-db3d-4f63-b381-f037c127408d" />
 
 
 
