@@ -90,8 +90,8 @@ before would count up from 0 (0, 1, 2, 3)
 now the array counts from -1/2 up to 1/2 (-1.5, -0.5, 0.5, 1)
 `
 
-<img width="1936" height="1048" alt="ScreenShot00017" src="https://github.com/user-attachments/assets/30304a47-599d-40a9-8ae7-45849875064a" />
-<img width="1936" height="1048" alt="ScreenShot00016" src="https://github.com/user-attachments/assets/6f0961f0-6077-4d1f-b0e6-5de6b6a6e98f" />
+<img alt="ScreenShot00017" src="https://github.com/user-attachments/assets/30304a47-599d-40a9-8ae7-45849875064a" />
+<img alt="ScreenShot00016" src="https://github.com/user-attachments/assets/6f0961f0-6077-4d1f-b0e6-5de6b6a6e98f" />
 
 
 
