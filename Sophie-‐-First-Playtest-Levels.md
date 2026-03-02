@@ -135,6 +135,13 @@ There is a more accurate variable that stores the velocity from last frame in th
 
 Finally the damage was moved to a 'damage taken' function that handles the damage comparisons and, if broken, updates the collision and physics for the ice particles fittingly
 
+# Thin Ice Improvement
+
+To make the thin ice more reliable, anchors were used to control the smashing instead. The ice would not have integrity but would be damgaged instantly if the master anchor (blue box at players feet) is active and overlapping.
+
+<img " alt="image" src="https://github.com/user-attachments/assets/fdef9712-fae0-4d8b-a3f1-b52342c95bd1" />
+At first, this system only used a negative velocity threshold (players falling at a certain speed) to activate
+
 
 #Bibliograpy
 EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
