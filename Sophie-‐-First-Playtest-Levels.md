@@ -94,6 +94,9 @@ now the array counts from -1/2 up to 1/2 (-1.5, -0.5, 0.5, 1)
 <img alt="ScreenShot00016" src="https://github.com/user-attachments/assets/6f0961f0-6077-4d1f-b0e6-5de6b6a6e98f" />
 
 
+The result is shown in the above screenshots as a variable from 0 (fully outdoors) to 1 (fully indoors). All that was left to do at this point was setting the result to the snowAlpha in the snow particle parameters to stop snow indoors.
+
+
 
 #Bibliograpy
 EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
