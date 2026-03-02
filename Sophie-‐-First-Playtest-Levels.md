@@ -71,6 +71,15 @@ The second approach was to use rays. 9 rays in a 3x3 grid would cast upwards fro
 * If 0 are colliding, the player is fully outdoors and snow will be fully visible. 
 * If all are colliding, the player is fully indoors and the snow will be fully transparent.
 
+<img width="1260" height="652" alt="image" src="https://github.com/user-attachments/assets/819d1ac4-9a6d-48fc-8cd9-f579a38b0b00" />
+<img width="728" height="678" alt="image" src="https://github.com/user-attachments/assets/d1113722-8f7d-4ccf-a814-b9222a621098" />
+This is the code and result for just one ray.
+
+<img width="1046" height="570" alt="image" src="https://github.com/user-attachments/assets/274353cf-4269-4354-abc7-dc51ecbd6ee5" />
+<img width="1936" height="1048" alt="ScreenShot00014" src="https://github.com/user-attachments/assets/718070a2-d683-4717-81ce-a31fcf039b50" />
+
+This is the code and result for generating several rays, using two for loops add rows and columns.
+
 
 
 #Bibliograpy
