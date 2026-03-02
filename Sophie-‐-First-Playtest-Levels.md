@@ -30,13 +30,18 @@ For the enemies inside, The guard blueprint was reused and recolored to save tim
 ## Snow
 
 To create the blizzard, a tutorial was used to help change a fountain niagra system into a more suitable snow system.
-<img width="1369" height="862" alt="ScreenShot00010" src="https://github.com/user-attachments/assets/88373f45-4f23-48e9-b1bc-d76f308d3374" />
+<img  alt="ScreenShot00010" src="https://github.com/user-attachments/assets/88373f45-4f23-48e9-b1bc-d76f308d3374" />
 
 To make a dynamic blizzard that can change direction and strenght, user parameters will effect the blizzard in real time. Gravity, for example, will use a blizzardDirection multiplied with a BlizzardStrength.
-<img width="377" height="137" alt="image" src="https://github.com/user-attachments/assets/30c7095a-27ae-4498-8159-9c7378b44718" />
+<img alt="image" src="https://github.com/user-attachments/assets/30c7095a-27ae-4498-8159-9c7378b44718" />
 
 This was then updated further, with the blizzard strength being inversely proportional to the cone size. This means that at 0, the snow will fall at different angles, whilst blizzard strength of 1 will make all snow fall in the exact same direction to convey the speed of the wind.
-<img width="348" height="106" alt="image" src="https://github.com/user-attachments/assets/44dd753c-bb89-48f3-8d06-73310462ede5" />
+
+Lerping was also used to smoothy increase the starting speed of the snow particles as blizzardStrength goes up.
+<img  alt="image" src="https://github.com/user-attachments/assets/44dd753c-bb89-48f3-8d06-73310462ede5" />
+<img width="357" height="327" alt="image" src="https://github.com/user-attachments/assets/5524300a-b350-4237-9438-a6de71460ec0" />
+
+
 
 
 
