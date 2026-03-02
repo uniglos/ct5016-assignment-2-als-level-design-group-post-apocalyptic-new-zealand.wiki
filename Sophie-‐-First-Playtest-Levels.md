@@ -100,13 +100,13 @@ The result is shown in the above screenshots as a variable from 0 (fully outdoor
 <img alt="ScreenShot00018" src="https://github.com/user-attachments/assets/f334d463-ae8e-41ae-84bd-03e6cb482b9f" />
 <img alt="ScreenShot00019" src="https://github.com/user-attachments/assets/4d1ac992-e568-4040-ac05-5c81b9e8860f" />
 
-## Fog
+### Fog
 
 A volumetric fog node was added to reduce the visibility outdoors when in blizzards. The density is altered by the same 'indoor percent' variable to slowly increase the effect as the player
 <img width="799" height="455" alt="image" src="https://github.com/user-attachments/assets/e334f797-7ab2-478f-a91c-10620e1a8ad7" />
 
 
-## Final Result
+### Final Result
 One of the final changes was spreading out and adding more raycasts. At the time of taking the photos and video below this was an 8x8 grid of raycasts spaced 100 units apart.
 [Youtube Link](https://youtu.be/CBVbnukKlag)
 
