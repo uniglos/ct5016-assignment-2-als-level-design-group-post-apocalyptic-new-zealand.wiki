@@ -142,6 +142,8 @@ To make the thin ice more reliable, anchors were used to control the smashing in
 <img " alt="image" src="https://github.com/user-attachments/assets/fdef9712-fae0-4d8b-a3f1-b52342c95bd1" />
 At first, this system only used a negative velocity threshold (players falling at a certain speed) to activate
 
+<img alt="ScreenShot00004" src="https://github.com/user-attachments/assets/251cfb57-ff97-482c-9de4-d27697e6ea29" />
+Another benefit of this system is that the parts of the ice that dont crumble can be chosen, so quick reacting players can mantle back up and carefully brush against the wall even if the ice breaks.
 
 #Bibliograpy
 EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
