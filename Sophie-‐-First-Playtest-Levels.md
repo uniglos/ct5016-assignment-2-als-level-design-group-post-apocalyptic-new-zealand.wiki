@@ -2,7 +2,7 @@
 
 The longest section of the game was the main focus to get done for the first playtest.
 
-##Landscape
+## Landscape
 
 Starting with the mountain and water, a material was created. After finding the SingleLayerWater shading model, a reflective water that had a bit of depth was made
 <img width="738" height="650" alt="image" src="https://github.com/user-attachments/assets/54c4c011-6c89-421a-8ccc-0dd5bf89fa66" />
@@ -60,7 +60,6 @@ This only took a small blueprint to work - find the player pawn, get its positio
 
 <img width="1936" height="1048" alt="ScreenShot00012" src="https://github.com/user-attachments/assets/c566968e-7ca9-404e-b70a-fdf632dbcf51" />
 One issue with the snow is that it would continue to snow indoors. The first approach to this was to use a box trigger above the players head to detect when indoors and slowly disable the snow.
-
 
 <img width="1936" height="1048" alt="ScreenShot00013" src="https://github.com/user-attachments/assets/bffb5628-9305-4f83-ace4-45348b68a76e" />
 Above shows the snow at 20% alpha.
