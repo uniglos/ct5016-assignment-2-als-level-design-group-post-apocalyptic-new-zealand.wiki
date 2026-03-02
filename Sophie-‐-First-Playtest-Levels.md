@@ -120,7 +120,11 @@ One of the final changes was spreading out and adding more raycasts. At the time
 The concept for the shimmy system would require making a entire new move state with transitions in/out. To make more tense sections above the cliff, thin ice was a alternative. This would be a platform that would slowly crack when the player walks atop it, with jumping and sprinting accelerating this process.
 
 <img src="https://github.com/user-attachments/assets/59172e78-a3ad-4953-8565-a4495365e1bf" />
-Unreal has a fracture system to quickly generate the broken ice fragment.
+Unreal has a fracture system to quickly generate the broken ice fragment. A variable, integrity, will start at 1.0 and will cause the ice to break once it reaches 0.
+
+<img width="1629" height="468" alt="image" src="https://github.com/user-attachments/assets/e1b4609c-7cf9-4e40-b38a-906d6cd4aadb" />
+Jump damage to this integrity is calculated by getting the players velocity as they hit the floor and dividing its length/1200. This does about 0.31 (31%) on a sprint jump.
+
 
 
 
