@@ -108,7 +108,8 @@ A volumetric fog node was added to reduce the visibility outdoors when in blizza
 
 ### Final Result
 One of the final changes was spreading out and adding more raycasts. At the time of taking the photos and video below this was an 8x8 grid of raycasts spaced 100 units apart.
-[Youtube Link](https://youtu.be/CBVbnukKlag)
+
+**[Youtube Link](https://youtu.be/CBVbnukKlag)**
 
 <img alt="ScreenShot00021" src="https://github.com/user-attachments/assets/2d037559-cf29-418b-a57d-bf566cd917a9" />
 <img alt="ScreenShot00022" src="https://github.com/user-attachments/assets/256b809d-bb56-48d0-9b15-984500005018" />
