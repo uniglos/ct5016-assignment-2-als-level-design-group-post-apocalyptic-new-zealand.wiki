@@ -115,6 +115,13 @@ One of the final changes was spreading out and adding more raycasts. At the time
 <img alt="ScreenShot00022" src="https://github.com/user-attachments/assets/256b809d-bb56-48d0-9b15-984500005018" />
 <img alt="ScreenShot00023" src="https://github.com/user-attachments/assets/b31c0286-db3d-4f63-b381-f037c127408d" />
 
+## Thin Ice
+
+The concept for the shimmy system would require making a entire new move state with transitions in/out. To make more tense sections above the cliff, thin ice was a alternative. This would be a platform that would slowly crack when the player walks atop it, with jumping and sprinting accelerating this process.
+
+<img src="https://github.com/user-attachments/assets/59172e78-a3ad-4953-8565-a4495365e1bf" />
+Unreal has a fracture system to quickly generate the broken ice fragment.
+
 
 
 #Bibliograpy
