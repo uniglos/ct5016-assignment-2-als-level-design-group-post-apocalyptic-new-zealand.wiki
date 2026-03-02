@@ -94,7 +94,12 @@ now the array counts from -1/2 up to 1/2 (-1.5, -0.5, 0.5, 1)
 <img alt="ScreenShot00016" src="https://github.com/user-attachments/assets/6f0961f0-6077-4d1f-b0e6-5de6b6a6e98f" />
 
 
-The result is shown in the above screenshots as a variable from 0 (fully outdoors) to 1 (fully indoors). All that was left to do at this point was setting the result to the snowAlpha in the snow particle parameters to stop snow indoors.
+The result is shown in the above screenshots as a variable from 0 (fully outdoors) to 1 (fully indoors). All that was left to do at this point was flipping then setting the result to the snowAlpha in the snow particle parameters to stop snow indoors.
+
+<img alt="image" src="https://github.com/user-attachments/assets/36b9b994-f6a6-4b73-8cf3-c588c61872ee" />
+<img alt="ScreenShot00018" src="https://github.com/user-attachments/assets/f334d463-ae8e-41ae-84bd-03e6cb482b9f" />
+<img alt="ScreenShot00019" src="https://github.com/user-attachments/assets/4d1ac992-e568-4040-ac05-5c81b9e8860f" />
+
 
 
 
