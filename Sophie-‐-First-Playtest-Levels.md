@@ -56,15 +56,20 @@ To improve this, the particles could spawn in a ring around the player. This onl
 <img alt="image" src="https://github.com/user-attachments/assets/ae514588-a5c5-49c6-8265-7e105b8dce1b" />
 This only took a small blueprint to work - find the player pawn, get its position and set the location to that plus an offset if the snow was not spawning high enough.
 
-### Snowing in Cave fix
+### Snow Outdoors Only Fix
 
 <img width="1936" height="1048" alt="ScreenShot00012" src="https://github.com/user-attachments/assets/c566968e-7ca9-404e-b70a-fdf632dbcf51" />
-One issue with the snow is that it would continue to snow indoors. The first approach to this was to use a box trigger above the players head to detect when indoors and slowly disable the snow.
+One issue with the snow is that it would continue to snow indoors. Above shows the snow in a cave
 
 <img width="1936" height="1048" alt="ScreenShot00013" src="https://github.com/user-attachments/assets/bffb5628-9305-4f83-ace4-45348b68a76e" />
 Above shows the snow at 20% alpha.
 
+The first approach to this was to use a box trigger above the players head to detect when indoors and slowly disable the snow, however this got overcomplicated quickly - the blueprint would have to track when anything is overlapping in real time.
+<img width="1084" height="365" alt="image" src="https://github.com/user-attachments/assets/e570730a-a880-48ac-a950-861ad07d1052" />
 
+The second approach was to use rays. 9 rays in a 3x3 grid would cast upwards from the players head. Each ray that hits something will decrease the snows visibility by 1/9th. 
+* If 0 are colliding, the player is fully outdoors and snow will be fully visible. 
+* If all are colliding, the player is fully indoors and the snow will be fully transparent.
 
 
 
