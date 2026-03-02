@@ -51,6 +51,10 @@ The tutorial recommends using a very large sphere to spawn particles, however it
 To improve this, the particles could spawn in a ring around the player. This only spawns particles close to the player but still gives an impression of it snowing everywhere. The inner ring size could be used to create a feeling of heavier snow too as more snow closes in towards the player.
 
 
+<img alt="image" src="https://github.com/user-attachments/assets/ae514588-a5c5-49c6-8265-7e105b8dce1b" />
+This only took a small blueprint to work - find the player pawn, get its position and set the location to that plus an offset if the snow was not spawning high enough.
+
+
 
 
 
