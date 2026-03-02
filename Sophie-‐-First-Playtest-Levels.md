@@ -130,6 +130,11 @@ Jump damage to this integrity is calculated by getting the players velocity as t
 
 There is a more accurate variable that stores the velocity from last frame in the player movement code. As the z velocity is set to 0 before the damage calculation is run, this ensures the vertical velocity of the player is accounted for. When the player falls from a few meters height, the platform will take over 1.0 integrity damage and smash instantly vs taking the ~30% from before.
 
+<img alt="ScreenShot00003" src="https://github.com/user-attachments/assets/f8e60357-9135-4496-a8f2-5d81f6e3570f" />
+<img alt="image" src="https://github.com/user-attachments/assets/bf6ef3e8-5013-496c-bf06-b0d1ceead01f" />
+
+Finally the damage was moved to a 'damage taken' function that handles the damage comparisons and, if broken, updates the collision and physics for the ice particles fittingly
+
 
 #Bibliograpy
 EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
