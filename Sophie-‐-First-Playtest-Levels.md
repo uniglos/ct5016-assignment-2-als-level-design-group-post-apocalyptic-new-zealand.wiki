@@ -33,13 +33,22 @@ To create the blizzard, a tutorial was used to help change a fountain niagra sys
 <img  alt="ScreenShot00010" src="https://github.com/user-attachments/assets/88373f45-4f23-48e9-b1bc-d76f308d3374" />
 
 To make a dynamic blizzard that can change direction and strenght, user parameters will effect the blizzard in real time. Gravity, for example, will use a blizzardDirection multiplied with a BlizzardStrength.
+
 <img alt="image" src="https://github.com/user-attachments/assets/30c7095a-27ae-4498-8159-9c7378b44718" />
 
 This was then updated further, with the blizzard strength being inversely proportional to the cone size. This means that at 0, the snow will fall at different angles, whilst blizzard strength of 1 will make all snow fall in the exact same direction to convey the speed of the wind.
 
 Lerping was also used to smoothy increase the starting speed of the snow particles as blizzardStrength goes up.
-<img  alt="image" src="https://github.com/user-attachments/assets/44dd753c-bb89-48f3-8d06-73310462ede5" />
+
+<img src="https://github.com/user-attachments/assets/44dd753c-bb89-48f3-8d06-73310462ede5" />
 <img width="357" height="327" alt="image" src="https://github.com/user-attachments/assets/5524300a-b350-4237-9438-a6de71460ec0" />
+
+## Efficiency
+The tutorial recommends using a very large sphere to spawn particles, however it is quite ineffecient; this approach can have 10,000s of particles exist simultaneously.
+
+<img width="605" height="650" alt="image" src="https://github.com/user-attachments/assets/47c31d41-ffc4-4833-ab49-3da7b60229b3" />
+
+To improve this, the particles could spawn in a ring around the player. This only spawns particles close to the player but still gives an impression of it snowing everywhere. The inner ring size could be used to create a feeling of heavier snow too as more snow closes in towards the player.
 
 
 
