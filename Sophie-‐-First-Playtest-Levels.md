@@ -80,8 +80,18 @@ This is the code and result for just one ray.
 
 <img alt="image" src="https://github.com/user-attachments/assets/274353cf-4269-4354-abc7-dc51ecbd6ee5" />
 <img alt="ScreenShot00014" src="https://github.com/user-attachments/assets/718070a2-d683-4717-81ce-a31fcf039b50" />
+This was moved to a function to keep the blueprint clean. Above is the functions code and in-game result for generating several rays, using two for loops add rows and columns. 
 
-This is the code and result for generating several rays, using two for loops add rows and columns.
+
+An additional bit of maths was needed in the first half of the function to recenter the array. This was done by converting the positions
+
+`
+before would count up from 0 (0, 1, 2, 3)
+now the array counts from -1/2 up to 1/2 (-1.5, -0.5, 0.5, 1)
+`
+
+<img width="1936" height="1048" alt="ScreenShot00017" src="https://github.com/user-attachments/assets/30304a47-599d-40a9-8ae7-45849875064a" />
+<img width="1936" height="1048" alt="ScreenShot00016" src="https://github.com/user-attachments/assets/6f0961f0-6077-4d1f-b0e6-5de6b6a6e98f" />
 
 
 
