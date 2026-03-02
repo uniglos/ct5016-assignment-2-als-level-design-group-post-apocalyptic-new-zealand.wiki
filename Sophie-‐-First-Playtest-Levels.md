@@ -2,6 +2,8 @@
 
 The longest section of the game was the main focus to get done for the first playtest.
 
+##Landscape
+
 Starting with the mountain and water, a material was created. After finding the SingleLayerWater shading model, a reflective water that had a bit of depth was made
 <img width="738" height="650" alt="image" src="https://github.com/user-attachments/assets/54c4c011-6c89-421a-8ccc-0dd5bf89fa66" />
 <img width="658" height="286" alt="image" src="https://github.com/user-attachments/assets/6b94fd7f-e425-4945-966b-82dfd47b3523" />
@@ -43,7 +45,7 @@ Lerping was also used to smoothy increase the starting speed of the snow particl
 <img src="https://github.com/user-attachments/assets/44dd753c-bb89-48f3-8d06-73310462ede5" />
 <img width="357" height="327" alt="image" src="https://github.com/user-attachments/assets/5524300a-b350-4237-9438-a6de71460ec0" />
 
-## Efficiency
+### Particle Efficiency
 The tutorial recommends using a very large sphere to spawn particles, however it is quite ineffecient; this approach can have 10,000s of particles exist simultaneously.
 
 <img width="605" height="650" alt="image" src="https://github.com/user-attachments/assets/47c31d41-ffc4-4833-ab49-3da7b60229b3" />
@@ -54,7 +56,14 @@ To improve this, the particles could spawn in a ring around the player. This onl
 <img alt="image" src="https://github.com/user-attachments/assets/ae514588-a5c5-49c6-8265-7e105b8dce1b" />
 This only took a small blueprint to work - find the player pawn, get its position and set the location to that plus an offset if the snow was not spawning high enough.
 
+### Snowing in Cave fix
 
+<img width="1936" height="1048" alt="ScreenShot00012" src="https://github.com/user-attachments/assets/c566968e-7ca9-404e-b70a-fdf632dbcf51" />
+One issue with the snow is that it would continue to snow indoors. The first approach to this was to use a box trigger above the players head to detect when indoors and slowly disable the snow.
+
+
+<img width="1936" height="1048" alt="ScreenShot00013" src="https://github.com/user-attachments/assets/bffb5628-9305-4f83-ace4-45348b68a76e" />
+Above shows the snow at 20% alpha.
 
 
 
