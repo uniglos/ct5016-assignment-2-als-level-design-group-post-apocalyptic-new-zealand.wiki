@@ -160,4 +160,27 @@ The bridge patrol offers two routes. Players can speed through the two guards an
 
 EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
 
-‌
+# The playtest
+
+# Questionnaire
+A questionnaire was made to collect feedback during the playtest
+
+## Questions 1-4
+<img width="1113" height="879" alt="image" src="https://github.com/user-attachments/assets/42949daa-a735-4763-9343-c4c050f5bcd5" />
+
+The first 4 questions quickly establish the levels strengths and weaknesses. 1 ensures the design matches both the brief (Post-Apocalyptic New Zealand) as well as the planned design. Urban was intentionally added as an incorrect theme
+
+
+<img src="https://github.com/user-attachments/assets/6310419c-918f-46e8-a237-914f6b42e805" />
+
+Question 1 results showed the level strongly fit our own fantasy idea, however the castle and apocalyptic themes were less universally recognised. Nobody ranked urban higher than a neutral, most even lower, which was as intended. 
+
+<img width="844" height="628" alt="image" src="https://github.com/user-attachments/assets/77ffd8a3-2467-4cbc-a58b-f1a583eac6c0" />
+
+Question 2 shows that the custom blizzard system was best recieved, with the terrain averaging second. This could suggest the gameplay mechanics are a bit too simplistic.
+
+
+
+## Improvements
+* Question 1 improvement - Stronger signs of apocalypse and stone architecture are needed. Frozen bodies, gothic roofs etc.
+* Question 2 improvement - More advanced gameplay segments. Consider puzzles, movement, maybe combat.
