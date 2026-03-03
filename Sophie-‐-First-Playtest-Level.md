@@ -210,9 +210,9 @@ Question 8 had many creative suggestions. The fantasy theme inspired many RPG-es
 Perhaps one of the most important questions, the most common answer of ~3 to 5 minutes is good. It shows the level is already long enough, but there is still a bit of room for adding more encounters and puzzles.  However, this number could be inflated due to the players having to fully restart 
 
 
-## Improvements
+# Milestones
 
-### By question
+## Notes from each question
 * Question 1 - Stronger signs of apocalypse and stone architecture are needed. Frozen bodies, gothic roofs etc.
 * Question 2 - More advanced gameplay segments. Consider puzzles, movement, maybe combat.
 * Question 3 - Utilise the ice in more creative ways, maybe explain and refine the breaking system
@@ -223,6 +223,19 @@ Perhaps one of the most important questions, the most common answer of ~3 to 5 m
 * Question 8 - People like the fantasy genre of the level, lean into this when making the new enemy type.  Yeti boss and Falling icicles as an environmental can be explored.
 * Question 9 - Some room for a longer level.
 
-### Focusing on goals
+
 To make this list easier to work with, the feedback was condensed into goals of varying importance.
+
+## High Priority
+
+### Bug fixes
+* Fix checkpoint
+* Stop players mantling off invisible ice
+
+## Medium Priority
+
+### Environmental Difficulty
+* TODO
+
+
 
