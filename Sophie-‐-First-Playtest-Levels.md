@@ -135,7 +135,7 @@ There is a more accurate variable that stores the velocity from last frame in th
 
 Finally the damage was moved to a 'damage taken' function that handles the damage comparisons and, if broken, updates the collision and physics for the ice particles fittingly
 
-# Thin Ice Improvement
+### Thin Ice Improvement
 
 To make the thin ice more reliable, anchors were used to control the smashing instead. The ice would not have integrity but would be damgaged instantly if the master anchor (blue box at players feet) is active and overlapping.
 
@@ -145,7 +145,7 @@ At first, this system only used a negative velocity threshold (players falling a
 <img alt="ScreenShot00004" src="https://github.com/user-attachments/assets/251cfb57-ff97-482c-9de4-d27697e6ea29" />
 Another benefit of this system is that the parts of the ice that dont crumble can be chosen, so quick reacting players can mantle back up and carefully brush against the wall even if the ice breaks.
 
-## Second Section - The Bridge Patrol
+# The Bridge Patrol
 
 The second section of the map was made at a faster pace now the main mechanics have been developed. 
 
