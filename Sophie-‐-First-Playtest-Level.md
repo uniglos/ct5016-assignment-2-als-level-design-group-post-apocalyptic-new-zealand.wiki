@@ -187,12 +187,30 @@ Question 3 has very clear results - the cracking thin ice is one of the most tre
 <img  src="https://github.com/user-attachments/assets/f50aa036-fd14-4141-82c3-39632f6a68bc" />
 Question 4 shows the most common bugs are the lack of working checkpoints and being able to mantle off falling ice. These were both be a priority fix.
 
+## Questions 5-8
+<img width="700" height="681" alt="image" src="https://github.com/user-attachments/assets/31e68a5b-2d23-404f-8d85-872b1a7e79e6" />
 
+The 5th through to 8th question on the questionnaire give players a chance for more qualitative and constructive feedback. 5 is to check the difficulty of the thin ice and 6 is just a general question about what players feel is missing. As the original vision for the enemies - floating 'frost eyes' - was not finished, question 8 let players recommend some alternative improvements to the guard with a gun.
+
+<img width="790" height="334" alt="image" src="https://github.com/user-attachments/assets/99ef20cb-0622-4fae-b7d6-00848e7cc6d0" />
+Question 5's pie chart was a good sign - most only fell once or twice. This means that the players quickly learned from their mistakes and managed to traverse ice sections well. The players who didn't fall likely mantled before falling, which could make the thin ice too easy to survive in a accidental break.
+
+<img width="1338" height="701" alt="image" src="https://github.com/user-attachments/assets/b4a58d41-53b8-4097-8570-3a212beb4a4b" />
+Question 6 has a variety of suggested improvements, some new and some seen previously. An interesting suggestion was the avalanche,
+
+<img width="876" height="723" alt="image" src="https://github.com/user-attachments/assets/7f0f26ca-9f52-403e-90ce-9037cf9c463f" />
+Question 7 is a bit more informal but still provides some useful insight. Most of the blocks were either snow, powdered snow or ice which shows the blizzard is very obvious. Sand, drip leaf and gravel are all likely references to them being falling hazards in Minecraft, so its more evidence that players enjoyed the 'trap' of crumbling thin ice.
+
+<img width="1324" height="741" alt="image" src="https://github.com/user-attachments/assets/1a758a7a-726b-436c-8797-0de25eb7605f" />
+Question 8 had many creative suggestions. The fantasy theme inspired many RPG-esque humanoids such as Vikings and ice wizards. A more environmental option, Ice spikes could be a good awareness check for players in caves, where they must check the ceiling for hazards too. Finally, a more complex but unique solution would be the Yeti. It is explained as a boss-like encounter, with a room of ice that slowly breaks as the fight goes on and makes the playable space smaller.
 
 
 ## Improvements
-* Question 1 improvement - Stronger signs of apocalypse and stone architecture are needed. Frozen bodies, gothic roofs etc.
-* Question 2 improvement - More advanced gameplay segments. Consider puzzles, movement, maybe combat.
-* Question 3 improvement - Utilise the ice in more creative ways, maybe explain and refine the breaking system
-* Question 4 improvement - Fix checkpoints and mantling off ice particles
-*
+* Question 1 - Stronger signs of apocalypse and stone architecture are needed. Frozen bodies, gothic roofs etc.
+* Question 2 - More advanced gameplay segments. Consider puzzles, movement, maybe combat.
+* Question 3 - Utilise the ice in more creative ways, maybe explain and refine the breaking system
+* Question 4 - Fix checkpoints and mantling off ice particles
+* Question 5 - Keep using the ice as is!
+* Question 6 - More enemies and look into avalanche hazard
+* Question 7 - No need to focus on blizzard theming for now, already very present.
+* Question 8 - People like the fantasy genre of the level, lean into this when making the new enemy type.  Yeti boss and Falling icicles as an environmental can be explored.
