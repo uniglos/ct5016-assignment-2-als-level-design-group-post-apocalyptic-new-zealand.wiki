@@ -145,7 +145,19 @@ At first, this system only used a negative velocity threshold (players falling a
 <img alt="ScreenShot00004" src="https://github.com/user-attachments/assets/251cfb57-ff97-482c-9de4-d27697e6ea29" />
 Another benefit of this system is that the parts of the ice that dont crumble can be chosen, so quick reacting players can mantle back up and carefully brush against the wall even if the ice breaks.
 
+## Second Section - The Bridge Patrol
+
+The second section of the map was made at a faster pace now the main mechanics have been developed. 
+
+<img width="1369" height="862" alt="ScreenShot00025" src="https://github.com/user-attachments/assets/aecc39cb-dc36-4628-95be-c7b287c73c67" />
+It features some more precise thin ice interactions as well as a bridge section where the player must jump between pieces of a crumbling bridge.
+
+<img alt="ScreenShot00027" src="https://github.com/user-attachments/assets/eb4d91a9-6718-426e-a6ba-c2d88002e504" />
+The bridge patrol offers two routes. Players can speed through the two guards and run around the corner for cover, or opt for the thin ice path on the outside. The thin ice path will crack even if shot by the guards, adding an additional risk factor when choosing the outside path.
+
 #Bibliograpy
+
+
 EZ Unreal (2024). Unreal Engine 5 Snow Effect Tutorial: EASY Niagara Setup. [online] YouTube. Available at: https://www.youtube.com/watch?v=yhK-Hmh-zsQ [Accessed 27 Feb. 2026].
 
 ‌
