@@ -25,3 +25,14 @@ To fix the checkpoint system, the game now fully saves at each checkpoint. This 
 <img width="572" height="336" alt="image" src="https://github.com/user-attachments/assets/7583e02c-d1be-479c-ae6e-d8881d83a476" />
 
 
+## New hazard (Medium Priority)
+
+The new hazard is the ice spikes. These are stalactites or stalagmites that will deal damage, with falling stalactites crushing players and upwards pointing stalagmites dealing damage when fell onto.
+
+These catch unwary players off-guard. One inspiration for this is the falling ice blocks from Celeste. Other than falling, it is the first hazard the player encounters. 
+
+<img width="961" height="752" alt="image" src="https://github.com/user-attachments/assets/c0ff6ec2-6df9-4b8f-92c2-782a9fc0a584" />
+The image above shows the first falling block in the game. It kills many players the first time they play through the prologue, which sets up the mountain to be a dangerous place.
+
+The protaganist will even mention this in dialogue, with the protaganist complaining about the danger and Granny - this games Mentor character - making a joke about how the rest of the journey will be even more perilous
+<img width="686" height="386" alt="image" src="https://github.com/user-attachments/assets/75d8bb44-e3e7-4bb8-8805-3ad660bb7af7" />
