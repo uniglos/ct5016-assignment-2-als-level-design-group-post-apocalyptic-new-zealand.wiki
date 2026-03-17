@@ -226,7 +226,7 @@ Perhaps one of the most important questions, the most common answer of ~3 to 5 m
 
 To make this list easier to work with, the feedback was condensed into goals of varying importance.
 
-## Plan for level
+## Next Steps
 
 ### Bug fixes
 * Fix checkpoint
@@ -259,6 +259,10 @@ To make this list easier to work with, the feedback was condensed into goals of 
 * Better indoor detection
 * Adaptive audio
 
+# Trello Board
+ All of these tasks were added to a Trello board, creating a list of focused tasks that can be updated and ticked off as they are done
+
+<img width="847" height="742" alt="image" src="https://github.com/user-attachments/assets/31b6df7b-261c-41bd-b001-53344721e2a3" />
 <img width="610" height="985" alt="image" src="https://github.com/user-attachments/assets/b5b310ea-943c-4d88-97ef-61d968154f21" />
 
 
