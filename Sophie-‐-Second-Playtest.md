@@ -35,4 +35,6 @@ These catch unwary players off-guard. One inspiration for this is the falling ic
 The image above shows the first falling block in the game. It kills many players the first time they play through the prologue, which sets up the mountain to be a dangerous place.
 
 The protaganist will even mention this in dialogue, with the protaganist complaining about the danger and Granny - this games Mentor character - making a joke about how the rest of the journey will be even more perilous
-<img width="686" height="386" alt="image" src="https://github.com/user-attachments/assets/75d8bb44-e3e7-4bb8-8805-3ad660bb7af7" />
+<img width="1821" height="907" alt="image" src="https://github.com/user-attachments/assets/e6b60be4-6067-4918-8f68-0d4aed0af23c" />
+<img width="1826" height="902" alt="image" src="https://github.com/user-attachments/assets/3ffec416-ce44-406e-ba82-971e4a475ca4" />
+
