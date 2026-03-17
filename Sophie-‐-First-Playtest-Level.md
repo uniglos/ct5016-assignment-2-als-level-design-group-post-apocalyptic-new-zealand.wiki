@@ -226,7 +226,7 @@ Perhaps one of the most important questions, the most common answer of ~3 to 5 m
 
 To make this list easier to work with, the feedback was condensed into goals of varying importance.
 
-## High Priority
+## Plan for level
 
 ### Bug fixes
 * Fix checkpoint
@@ -234,8 +234,34 @@ To make this list easier to work with, the feedback was condensed into goals of 
 
 ## Medium Priority
 
-### Environmental Difficulty
-* TODO
+### Add detail
+* More gothic architecture - cliffside spires etc.
+
+## Puzzles
+* Plan a more complex puzzle to include in the level
+* Implement puzzle
+
+## Basic audio system
+* Wind whistling when outside
+* Ice smashing sound for thin ice
+* Scary audio for enemies - maybe sound queues for changing direction?
+
+### Enemy & Hazard
+* Decide what enemy and hazard will be added from suggestions
+* Add new enemy type
+* Add new hazard type
+
+## Low Priority
+### Level Length
+* Add more platforming sections
+
+### Update blizzard system
+* Better indoor detection
+* Adaptive audio
+
+<img width="610" height="985" alt="image" src="https://github.com/user-attachments/assets/b5b310ea-943c-4d88-97ef-61d968154f21" />
+
+
 
 
 
