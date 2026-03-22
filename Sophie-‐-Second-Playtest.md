@@ -25,7 +25,17 @@ To fix the checkpoint system, the game now fully saves at each checkpoint. This 
 <img width="572" height="336" alt="image" src="https://github.com/user-attachments/assets/7583e02c-d1be-479c-ae6e-d8881d83a476" />
 
 
-## New hazard (Medium Priority)
+## Gothic Architecture (Medium Priority)
+The gothic architecture was started with the further backdrop buldings that could be made lower detail than the playable space.
+
+<img width="1002" height="587" alt="image" src="https://github.com/user-attachments/assets/dfca8aec-258b-44d4-b806-ff8d8f28486b" />
+The first iteration of this was just using cylinders and cones to make spires higher in the mountain, with curved stairs connecting them.
+
+<img width="1057" height="815" alt="image" src="https://github.com/user-attachments/assets/95157415-8e6c-4515-bb20-1acf80e6d38b" />
+This was made into a static mesh and duplicated across the closer mountain range
+
+
+## TODO - New hazard (Medium Priority)
 
 The new hazard is the ice spikes. These are stalactites or stalagmites that will deal damage, with falling stalactites crushing players and upwards pointing stalagmites dealing damage when fell onto.
 
@@ -36,6 +46,6 @@ The image above shows the first falling block in the game. It kills many players
 
 <img alt="image" src="https://github.com/user-attachments/assets/e6b60be4-6067-4918-8f68-0d4aed0af23c" />
 <img alt="image" src="https://github.com/user-attachments/assets/3ffec416-ce44-406e-ba82-971e4a475ca4" />
-The protaganist will even mention this in dialogue, with the protaganist complaining about the danger and Granny - this games Mentor character - making a joke about how the rest of the journey will be even more perilous
+The protaganist even mentions this in dialogue, with the protaganist complaining about the danger and Granny - this games Mentor character - making a joke about how the rest of the journey will be even more perilous
 
 
