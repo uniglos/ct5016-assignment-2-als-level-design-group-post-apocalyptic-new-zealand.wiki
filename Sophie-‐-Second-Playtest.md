@@ -34,7 +34,8 @@ The first iteration of this was just using cylinders and cones to make spires hi
 <img width="1057" height="815" alt="image" src="https://github.com/user-attachments/assets/95157415-8e6c-4515-bb20-1acf80e6d38b" />
 This was made into a static mesh and duplicated across the closer mountain range.
 
-## Asset Needed Board
+
+### Asset Needed Board
 
 To help organise what modular or hero 3D assets and decals are needed for the levels, a shared Asset Needed Board was created.
 
@@ -42,6 +43,14 @@ To help organise what modular or hero 3D assets and decals are needed for the le
 <img width="1079" height="1179" alt="image" src="https://github.com/user-attachments/assets/75d208e2-a957-48d0-816d-2ef9928ec986" />
 
 This let individual team members choose what needs to be done and what to work on
+
+### Making the Spires - Walls
+
+The walls would be hexagonal rather than square. They are made of three walls with an 60° bend to create the six sides
+<img width="940" height="889" alt="image" src="https://github.com/user-attachments/assets/84d5262c-ec16-4b48-a2dd-cbf836d348c4" />
+
+<img width="902" height="705" alt="image" src="https://github.com/user-attachments/assets/492cc250-9d69-4904-9629-509e5ba549c7" />
+Pillars were added that, whilst scaling nicely side by side, were a bit jagged vertically.
 
 
 ## TODO - New hazard (Medium Priority)
