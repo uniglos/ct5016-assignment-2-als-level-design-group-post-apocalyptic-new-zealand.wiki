@@ -32,7 +32,16 @@ The gothic architecture was started with the further backdrop buldings that coul
 The first iteration of this was just using cylinders and cones to make spires higher in the mountain, with curved stairs connecting them.
 
 <img width="1057" height="815" alt="image" src="https://github.com/user-attachments/assets/95157415-8e6c-4515-bb20-1acf80e6d38b" />
-This was made into a static mesh and duplicated across the closer mountain range
+This was made into a static mesh and duplicated across the closer mountain range.
+
+## Asset Needed Board
+
+To help organise what modular or hero 3D assets and decals are needed for the levels, a shared Asset Needed Board was created.
+
+<img width="288" height="931" alt="image" src="https://github.com/user-attachments/assets/1d8a5c99-0291-4b40-b227-52e9a2c354ac" />
+<img width="1079" height="1179" alt="image" src="https://github.com/user-attachments/assets/75d208e2-a957-48d0-816d-2ef9928ec986" />
+
+This let individual team members choose what needs to be done and what to work on
 
 
 ## TODO - New hazard (Medium Priority)
