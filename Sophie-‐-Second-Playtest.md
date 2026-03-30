@@ -42,6 +42,8 @@ Making a fruit crate started with turning the top of the box into a pile into by
 
 <img width="1131" height="768" alt="image" src="https://github.com/user-attachments/assets/fd6916c1-030a-4d9e-976d-a524d6daa0f6" />
 
+<img width="841" height="714" alt="image" src="https://github.com/user-attachments/assets/5f91e85f-2aac-44af-a4c2-1e54f9a8e8c0" />
+A cloth or book crate was done by extruding the plane and scaling down the side edge loops to make it look like a folded piece of cloth. An inset helps create some volume too.
 
 
 
