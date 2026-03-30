@@ -25,15 +25,7 @@ To fix the checkpoint system, the game now fully saves at each checkpoint. This 
 <img width="572" height="336" alt="image" src="https://github.com/user-attachments/assets/7583e02c-d1be-479c-ae6e-d8881d83a476" />
 
 
-## Gothic Architecture (Medium Priority)
-The gothic architecture was started with the further backdrop buldings that could be made lower detail than the playable space.
-
-<img width="1002" height="587" alt="image" src="https://github.com/user-attachments/assets/dfca8aec-258b-44d4-b806-ff8d8f28486b" />
-The first iteration of this was just using cylinders and cones to make spires higher in the mountain, with curved stairs connecting them.
-
-<img width="1057" height="815" alt="image" src="https://github.com/user-attachments/assets/95157415-8e6c-4515-bb20-1acf80e6d38b" />
-This was made into a static mesh and duplicated across the closer mountain range.
-
+## Architecture (Medium Priority)
 
 ### Asset Needed Board
 
@@ -42,15 +34,16 @@ To help organise what modular or hero 3D assets and decals are needed for the le
 <img width="288" height="931" alt="image" src="https://github.com/user-attachments/assets/1d8a5c99-0291-4b40-b227-52e9a2c354ac" />
 <img width="1079" height="1179" alt="image" src="https://github.com/user-attachments/assets/75d208e2-a957-48d0-816d-2ef9928ec986" />
 
-This let individual team members choose what needs to be done and what to work on
+This let individual team members choose what needs to be done and what to work on.
 
-### Making the Spires - Walls
+### Making the market assets
 
-The walls would be hexagonal rather than square. They are made of three walls with an 60° bend to create the six sides
-<img width="940" height="889" alt="image" src="https://github.com/user-attachments/assets/84d5262c-ec16-4b48-a2dd-cbf836d348c4" />
+Making a fruit crate started with turning the top of the box into a pile into by using noise and a ffd to give it the general curve shape.
 
-<img width="902" height="705" alt="image" src="https://github.com/user-attachments/assets/492cc250-9d69-4904-9629-509e5ba549c7" />
-Pillars were added that, whilst scaling nicely side by side, were a bit jagged vertically.
+<img width="1131" height="768" alt="image" src="https://github.com/user-attachments/assets/fd6916c1-030a-4d9e-976d-a524d6daa0f6" />
+
+
+
 
 
 ## TODO - New hazard (Medium Priority)
