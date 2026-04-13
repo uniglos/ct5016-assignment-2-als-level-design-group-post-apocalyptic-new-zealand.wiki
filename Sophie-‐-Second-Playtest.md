@@ -45,6 +45,12 @@ Making a fruit crate started with turning the top of the box into a pile into by
 <img width="841" height="714" alt="image" src="https://github.com/user-attachments/assets/5f91e85f-2aac-44af-a4c2-1e54f9a8e8c0" />
 A cloth or book crate was done by extruding the plane and scaling down the side edge loops to make it look like a folded piece of cloth. An inset helps create some volume too.
 
+## Frosteye Enemy (Medium Priority)
+I went back to a previous enemy idea - the Frosteye. These would slowly rotate and freeze anyone caught in the vision cone. The visual component of this enemy is very quick to protoype - two spheres for the eye and a transparent cone to show its vision. I also used a rotatingmovement component to quickly get the rotating sentry behaviour going.
+
+[frosteye.webm](https://github.com/user-attachments/assets/31564bf0-fe5a-4b6a-920c-7e4a80300b67)
+
+
 
 
 
