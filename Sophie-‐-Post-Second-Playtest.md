@@ -2,7 +2,20 @@
 
 ## Feedback
 
+## Playtest form
+### Frosteyes
+<img width="778" height="672" alt="image" src="https://github.com/user-attachments/assets/c0f91c03-2598-4a51-a289-1024e938dc04" />
+The new frosteye enemies are recieved very, getting an average of 4.21/5 for being threatening even when their vision and damage mechanics were not working.
+
+
 ## Trello Board state
+### Asset board
+<img width="847" height="819" alt="image" src="https://github.com/user-attachments/assets/ac67c267-8c47-4e57-a9b0-7cec56459ea0" />
+A few assets were created but there are still plenty that can be done. Decals are a notably missing detail from the level, especially the lichen ones that would serve as hints for platforming.
+
+### Features
+<img width="838" height="578" alt="image" src="https://github.com/user-attachments/assets/f3e736dc-abc0-4b82-9ff9-51c43407a313" />
+The features board is similar - around halfway though the medium priority tasks. Features such as a new hazard, working enemies and a puzzle were all absent from the playtest.
 
 # Updates after playtests
 
