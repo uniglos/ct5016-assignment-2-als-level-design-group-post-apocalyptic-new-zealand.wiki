@@ -37,10 +37,12 @@ The protagonist even mentions this in dialogue, with the protagonist complaining
 ### Implementation
 **Player Damage**
 The first step was to create the blueprint. I opted to separate the blueprint into a visual ice cone and a simpler box trigger.
+
 <img width="295" height="413" alt="image" src="https://github.com/user-attachments/assets/0fd2712e-efcc-4ae5-8b09-bf9b96d5c3b0" />
 
 Then, a simple blueprint will check if collision is player and, if so, apply 50 damage.
-<img alt="image" src="https://github.com/user-attachments/assets/9c278ef7-ce58-4373-a011-2d2b9816c661" />
+<img width="971" height="315" alt="image" src="https://github.com/user-attachments/assets/cd8d8208-a333-4ec0-9149-46ae210e1792" />
+
 
 **Falling and stopping**
 A ProjectileMovement handles the movement of the icicle, giving it basic gravity. To make the icicle 'embed' into the ground, a seperate trigger is used for stopping the falling
@@ -52,6 +54,9 @@ The blueprint was updated with the new logic
 
 And the result is an icicle that falls and pierces into the ground
 <img alt="Screenshot 2026-04-21 130047" src="https://github.com/user-attachments/assets/77dd6258-b0e2-4757-a313-ce033a16f927" />
+
+**All together: Exmaple video**
+[iciclefallworks.webm](https://github.com/user-attachments/assets/bc4bd358-8125-4c80-9d6a-3d856e37e881)
 
 
 
