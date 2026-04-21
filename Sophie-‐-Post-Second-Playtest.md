@@ -40,18 +40,18 @@ The first step was to create the blueprint. I opted to separate the blueprint in
 <img width="295" height="413" alt="image" src="https://github.com/user-attachments/assets/0fd2712e-efcc-4ae5-8b09-bf9b96d5c3b0" />
 
 Then, a simple blueprint will check if collision is player and, if so, apply 50 damage.
-<img width="2765" height="1163" alt="image" src="https://github.com/user-attachments/assets/9c278ef7-ce58-4373-a011-2d2b9816c661" />
+<img alt="image" src="https://github.com/user-attachments/assets/9c278ef7-ce58-4373-a011-2d2b9816c661" />
 
 **Falling and stopping**
 A ProjectileMovement handles the movement of the icicle, giving it basic gravity. To make the icicle 'embed' into the ground, a seperate trigger is used for stopping the falling
 
-<img width="848" height="466" alt="image" src="https://github.com/user-attachments/assets/c1ec08e6-3141-47ef-96bc-e67c84e8a9b8" />
+<img alt="image" src="https://github.com/user-attachments/assets/c1ec08e6-3141-47ef-96bc-e67c84e8a9b8" />
 
 The blueprint was updated with the new logic
-<img width="909" height="526" alt="image" src="https://github.com/user-attachments/assets/6122e8f3-cb90-4c3a-86f7-d3f69d2dc4a4" />
+<img alt="image" src="https://github.com/user-attachments/assets/6122e8f3-cb90-4c3a-86f7-d3f69d2dc4a4" />
 
 And the result is an icicle that falls and pierces into the ground
-<img width="614" height="706" alt="Screenshot 2026-04-21 130047" src="https://github.com/user-attachments/assets/77dd6258-b0e2-4757-a313-ce033a16f927" />
+<img alt="Screenshot 2026-04-21 130047" src="https://github.com/user-attachments/assets/77dd6258-b0e2-4757-a313-ce033a16f927" />
 
 
 
