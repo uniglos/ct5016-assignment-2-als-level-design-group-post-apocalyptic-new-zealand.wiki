@@ -55,8 +55,8 @@ The blueprint was updated with the new logic
 And the result is an icicle that falls and pierces into the ground
 <img alt="Screenshot 2026-04-21 130047" src="https://github.com/user-attachments/assets/77dd6258-b0e2-4757-a313-ce033a16f927" />
 
-**All together: Exmaple video**
-[iciclefallworks.webm](https://github.com/user-attachments/assets/bc4bd358-8125-4c80-9d6a-3d856e37e881)
+
+ ### [Click here for Example Video!](https://github.com/user-attachments/assets/bc4bd358-8125-4c80-9d6a-3d856e37e881)
 
 
 
