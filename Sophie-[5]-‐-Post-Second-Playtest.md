@@ -19,7 +19,10 @@ The features board is similar - around halfway though the medium priority tasks.
 
 # Updates after playtests
 
-## New hazard (Medium Priority)
+## Intro Cutscene
+The market level was in the game but not being used, so implementing the planned introduction would be ideal. The first step is getting the level ready, first by adding  a warmer sun and some mountains to create the sunny market at the start of the story.
+<img alt="image" src="https://github.com/user-attachments/assets/4911fcfb-01e9-4d56-a2a7-ec06f1f85ef8" />
+
 
 
 ## New hazard (Medium Priority)
