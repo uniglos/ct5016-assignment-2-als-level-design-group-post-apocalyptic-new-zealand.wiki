@@ -23,9 +23,14 @@ The features board is similar - around halfway though the medium priority tasks.
 The market level was in the game but not being used, so implementing the planned introduction would be ideal. The first step is getting the level ready, first by adding  a warmer sun and some mountains to create the sunny market at the start of the story.
 <img alt="image" src="https://github.com/user-attachments/assets/4911fcfb-01e9-4d56-a2a7-ec06f1f85ef8" />
 
-Rather than making a cutscene, I could use the systems I had already developed - especially the 'SetBlizzardLevel' triggers - to have the weather suddenly shift as the player naturally explores. This could then spawn enemies and force the player to run down a alleyway, with a trigger skipping to the start of the next level.
+Rather than making a cutscene, the systems already developed - especially the 'SetBlizzardLevel' triggers - could be used to have the weather suddenly shift as the player naturally explores. This could then spawn enemies and force the player to run down a alleyway, with a trigger skipping to the start of the next level.
 
+To implement this second enemy spawning behaviour, a level sequence was created that moves invisible enemies up to the level and makes them visible
+<img width="1712" height="1153" alt="image" src="https://github.com/user-attachments/assets/4d46b093-c757-4ffc-83f1-86e9710d1d30" />
 
+Then, a child of the SetBlizzardStrength trigger was created to trigger both of these changes at once. The final result is a sudden, intentionally startling transition between a sunny day out to a hostile blizzard.
+
+[introlevelsequence.webm](https://github.com/user-attachments/assets/43e269f9-f74f-49cc-a53e-6b98613def5b)
 
 ## New hazard (Medium Priority)
 
