@@ -19,9 +19,11 @@ The features board is similar - around halfway though the medium priority tasks.
 
 # Updates after playtests
 
-## Intro Cutscene
+## Making an Intro 
 The market level was in the game but not being used, so implementing the planned introduction would be ideal. The first step is getting the level ready, first by adding  a warmer sun and some mountains to create the sunny market at the start of the story.
 <img alt="image" src="https://github.com/user-attachments/assets/4911fcfb-01e9-4d56-a2a7-ec06f1f85ef8" />
+
+Rather than making a cutscene, I could use the systems I had already developed - especially the 'SetBlizzardLevel' triggers - to have the weather suddenly shift as the player naturally explores. This could then spawn enemies and force the player to run down a alleyway, with a trigger skipping to the start of the next level.
 
 
 
