@@ -19,7 +19,10 @@ The features board is similar - around halfway though the medium priority tasks.
 
 # Updates after playtests
 
-## TODO - New hazard (Medium Priority)
+## New hazard (Medium Priority)
+
+
+## New hazard (Medium Priority)
 
 ### Inspiration
 
@@ -46,13 +49,12 @@ Then, a simple blueprint will check if collision is player and, if so, apply 50 
 
 **Falling and stopping**
 A ProjectileMovement handles the movement of the icicle, giving it basic gravity. To make the icicle 'embed' into the ground, a seperate trigger is used for stopping the falling
-
 <img alt="image" src="https://github.com/user-attachments/assets/c1ec08e6-3141-47ef-96bc-e67c84e8a9b8" />
 
 The blueprint was updated with the new logic
 <img alt="image" src="https://github.com/user-attachments/assets/6122e8f3-cb90-4c3a-86f7-d3f69d2dc4a4" />
 
-And the result is an icicle that falls and pierces into the ground
+And the result is an icicle that falls and pierces into the ground. A final trigger is used to set the height of the icicle when in the ground, as this is what actually stops it falling.
 <img alt="Screenshot 2026-04-21 130047" src="https://github.com/user-attachments/assets/77dd6258-b0e2-4757-a313-ce033a16f927" />
 
 
