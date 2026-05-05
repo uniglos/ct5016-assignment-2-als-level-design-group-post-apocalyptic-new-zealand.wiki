@@ -44,6 +44,11 @@ Red sand is the simplest, interpolating between a darker orange and beige colour
 The stone is similar, only adding a cosine node to make the noise into a swirling frost layer
 <img alt="image" src="https://github.com/user-attachments/assets/b5ec0522-d3c7-4255-b885-c44f74c2e96b" />
 
+### Snow
+The snow works similarly to the sand, using noise to create small ice crystals deposited throughout
+<img alt="image" src="https://github.com/user-attachments/assets/74222cae-6da4-4feb-a1cf-9fa9fdeea92e" />
+
+
 
 
 
