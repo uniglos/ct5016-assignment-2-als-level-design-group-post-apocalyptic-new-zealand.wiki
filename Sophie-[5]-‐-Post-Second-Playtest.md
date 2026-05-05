@@ -32,6 +32,21 @@ Then, a child of the SetBlizzardStrength trigger was created to trigger both of 
 
 [introlevelsequence.webm](https://github.com/user-attachments/assets/43e269f9-f74f-49cc-a53e-6b98613def5b)
 
+## Material updates
+
+To make the materials clearer, I spent a hour or so making quick noise-based materials for the sand, stone and snow materials.
+
+### Red Sand
+Red sand is the simplest, interpolating between a darker orange and beige colour based on a tiny noise
+<img alt="image" src="https://github.com/user-attachments/assets/5873be86-4e0a-4f53-af32-0b5563a1106b" />
+
+### Stone
+The stone is similar, only adding a cosine node to make the noise into a swirling frost layer
+<img alt="image" src="https://github.com/user-attachments/assets/b5ec0522-d3c7-4255-b885-c44f74c2e96b" />
+
+
+
+
 ## New hazard (Medium Priority)
 
 ### Inspiration
