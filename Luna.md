@@ -52,4 +52,54 @@ and the initial enemy was moved further away so the player had a gun in time for
 
 ### Playtesting
 
+After the first playtest it was clear people found the level too challenging, this was due to some of the parkour being incredibly narrow, this and the gun segment was too challenging, it would take until the second playtest to find out why, along with the level being too hard the game was too short, furthermore parts of the game were unclear such as the ice that breaks beneath the player. Lastly the combat segment was found to be too difficult.
+<img width="763" height="591" alt="image" src="https://github.com/user-attachments/assets/9cd933a4-ea16-42bd-83d7-bd0056945d34" />
+<img width="768" height="634" alt="image" src="https://github.com/user-attachments/assets/47af50f1-66b4-4026-b25a-d41d91e5ff15" />
+
+with these changes in mind I decided to make the parkour easier and try make the gun segment easier.
+
+_**What Changed?**_
+Firstly the parkour was moved, however it was reverted at some point during the playtest, so it had to be fixed midway through, along with this the enemies were moved to make it easier to stealth through, however they were still going to be a problem for the last playtest, I just didn’t know yet.
+<img width="849" height="392" alt="image" src="https://github.com/user-attachments/assets/4f381edb-511a-4eea-a543-3a55b7b591f5" />
+<img width="889" height="453" alt="image" src="https://github.com/user-attachments/assets/d055f984-3f41-424a-89b7-693ad6b9d8b7" />
+Ontop of this the ice collisions were updated so that the ice broke when it should and not whenever the player touched it after slightly falling, this made it so the player could jump up onto it, but if they jumped while on it the ice would break.
+
+The original enemy shooting segment was turned into a stealth segment, this should hopefully keep a challenge to the game however due to changing the enemies locations it was going to be possible.
+
+Lastly an indoor segment was added, this would serve as the main combat point for the player, on the pedestal is a pistol the player can use to shoot the enemies.
+<img width="558" height="452" alt="image" src="https://github.com/user-attachments/assets/1ae739f0-1f4e-4545-a2d4-d48a8148e0a1" />
+
+The final segment was built so the player could partially stealth it, giving the player some agency over their playthrough.
+<img width="1129" height="535" alt="image" src="https://github.com/user-attachments/assets/fcf0f0b1-d2c1-4dc3-ac21-a7f5b5069c20" />
+
+_**Playtest 2 Feedback**_
+After the second playtest the feedback started looking much more positive towards the parkour, minus the bug where the parkour was impossible for the first quarter of the playtest as it had somehow reverted, however this was fixed in the playtest.
+<img width="748" height="321" alt="image" src="https://github.com/user-attachments/assets/517c84cd-711c-4ec1-8774-3802a055d8ba" />
+
+People clearly found the game much more fun on average
+
+<img width="601" height="253" alt="image" src="https://github.com/user-attachments/assets/13059574-c85f-42ef-9af1-8fd4c263b01d" />
+
+People still found the level hard, however they were no longer giving feedback about it being impossible, however for some reason the enemies were still causing too much trouble.Now for the new part of the level, i wanted to see how people reacted to the new indoor part of the level.
+
+<img width="746" height="416" alt="image" src="https://github.com/user-attachments/assets/c164b41f-3f4c-443c-bef3-a81bccdb0f5f" />
+
+Here the problem of the enemies having a scary view range became very apparent and would need to be looked into, these were the main two points of contention in the feedback, and so became the focal point of the level’s improvements.
+
+_**Post Playtest 2 Improvements**_
+I once again made the parkour easier along with changing the enemy’s cone of view to not see as far, along with this, the game needed polish.
+<img width="723" height="538" alt="image" src="https://github.com/user-attachments/assets/581118ba-8100-43e9-93b2-9d66ff6b1cad" />
+<img width="755" height="498" alt="image" src="https://github.com/user-attachments/assets/de05895a-3a0f-461d-b884-29b8f91a9deb" />
+
+The shadow’s stronghold was added atop the mountain along with texturing for the mountains.These two parts of the levels were seen to be a major point of error for the player to parkour, so they were extended and rotated accordingly to make them much easier.
+
+<img width="364" height="300" alt="image" src="https://github.com/user-attachments/assets/fbea016f-1e11-4696-9040-3c9616b62aa5" />
+<img width="466" height="201" alt="image" src="https://github.com/user-attachments/assets/246cd326-f1bf-469b-9345-72cb5fc3f0f8" />
+
+assets created for the level The following are, the tower wall, the tower spire and the tower spire top all created for the castle in this level.
+<img width="347" height="471" alt="image" src="https://github.com/user-attachments/assets/9e03cada-03e1-4290-bc3e-118382dc21fe" />
+<img width="328" height="371" alt="image" src="https://github.com/user-attachments/assets/b56b9a35-514c-48fc-80eb-796914ed22e3" />
+<img width="254" height="340" alt="image" src="https://github.com/user-attachments/assets/726c03ce-f9aa-4be2-a4b3-85b708eea17f" />
+
+
 #### Summary
