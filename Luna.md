@@ -27,6 +27,7 @@ This level takes place a few years after the events of the first level, the play
 
 
 <img width="1080" height="607" alt="image" src="https://github.com/user-attachments/assets/c7ead9e1-d1a5-4fda-a99a-aee64bddcb0c" />
+
 One major bit of inspiration i had for my level was Read Dead Online’s canyon and its rocky architecture, of course this would need to be changed and made into a snowscape rather than a desert canyon.
 
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/2018cb7c-5e01-41cf-93e2-e7dcfb8cc2ae" />
@@ -41,18 +42,22 @@ _**The Initial Idea**_
 <img width="428" height="397" alt="image" src="https://github.com/user-attachments/assets/f0d5f3c7-0c94-4f46-af02-76a588e65cda" />
 
 This is the initial design for the level, the player would be traversing a narrow ledge in which the ledge is filled with both enemies and traps, this was heavily inspired by The Last Of Us Part II in ‘The Overlook’ Chapter. This level takes place in the southern part of new Zealand due to its alps. This original level design was eventually was revised before the first playtest, the starting position was turned into a bridge. That had collapsed
+
 <img width="754" height="600" alt="image" src="https://github.com/user-attachments/assets/9b53cccf-31c0-4ea5-ba75-1b4d216c4c26" />
 
 <img width="1020" height="373" alt="image" src="https://github.com/user-attachments/assets/e2f97734-d9c1-456a-bc53-aa7037cc3687" />
+
 *Note that fog is included in this version but has been removed for the screenshot*
 and the initial enemy was moved further away so the player had a gun in time for the first fight.
 
 <img width="901" height="425" alt="image" src="https://github.com/user-attachments/assets/323b5c56-8315-45eb-a228-94c76ce9f3cd" />
+
 *Green boxes are the ice traps*
 
 ### Playtesting
 
 After the first playtest it was clear people found the level too challenging, this was due to some of the parkour being incredibly narrow, this and the gun segment was too challenging, it would take until the second playtest to find out why, along with the level being too hard the game was too short, furthermore parts of the game were unclear such as the ice that breaks beneath the player. Lastly the combat segment was found to be too difficult.
+
 <img width="763" height="591" alt="image" src="https://github.com/user-attachments/assets/9cd933a4-ea16-42bd-83d7-bd0056945d34" />
 <img width="768" height="634" alt="image" src="https://github.com/user-attachments/assets/47af50f1-66b4-4026-b25a-d41d91e5ff15" />
 
@@ -60,20 +65,25 @@ with these changes in mind I decided to make the parkour easier and try make the
 
 _**What Changed?**_
 Firstly the parkour was moved, however it was reverted at some point during the playtest, so it had to be fixed midway through, along with this the enemies were moved to make it easier to stealth through, however they were still going to be a problem for the last playtest, I just didn’t know yet.
+
 <img width="849" height="392" alt="image" src="https://github.com/user-attachments/assets/4f381edb-511a-4eea-a543-3a55b7b591f5" />
 <img width="889" height="453" alt="image" src="https://github.com/user-attachments/assets/d055f984-3f41-424a-89b7-693ad6b9d8b7" />
+
 Ontop of this the ice collisions were updated so that the ice broke when it should and not whenever the player touched it after slightly falling, this made it so the player could jump up onto it, but if they jumped while on it the ice would break.
 
 The original enemy shooting segment was turned into a stealth segment, this should hopefully keep a challenge to the game however due to changing the enemies locations it was going to be possible.
 
 Lastly an indoor segment was added, this would serve as the main combat point for the player, on the pedestal is a pistol the player can use to shoot the enemies.
+
 <img width="558" height="452" alt="image" src="https://github.com/user-attachments/assets/1ae739f0-1f4e-4545-a2d4-d48a8148e0a1" />
 
 The final segment was built so the player could partially stealth it, giving the player some agency over their playthrough.
+
 <img width="1129" height="535" alt="image" src="https://github.com/user-attachments/assets/fcf0f0b1-d2c1-4dc3-ac21-a7f5b5069c20" />
 
 _**Playtest 2 Feedback**_
 After the second playtest the feedback started looking much more positive towards the parkour, minus the bug where the parkour was impossible for the first quarter of the playtest as it had somehow reverted, however this was fixed in the playtest.
+
 <img width="748" height="321" alt="image" src="https://github.com/user-attachments/assets/517c84cd-711c-4ec1-8774-3802a055d8ba" />
 
 People clearly found the game much more fun on average
@@ -88,6 +98,7 @@ Here the problem of the enemies having a scary view range became very apparent a
 
 _**Post Playtest 2 Improvements**_
 I once again made the parkour easier along with changing the enemy’s cone of view to not see as far, along with this, the game needed polish.
+
 <img width="723" height="538" alt="image" src="https://github.com/user-attachments/assets/581118ba-8100-43e9-93b2-9d66ff6b1cad" />
 <img width="755" height="498" alt="image" src="https://github.com/user-attachments/assets/de05895a-3a0f-461d-b884-29b8f91a9deb" />
 
@@ -97,6 +108,7 @@ The shadow’s stronghold was added atop the mountain along with texturing for t
 <img width="466" height="201" alt="image" src="https://github.com/user-attachments/assets/246cd326-f1bf-469b-9345-72cb5fc3f0f8" />
 
 assets created for the level The following are, the tower wall, the tower spire and the tower spire top all created for the castle in this level.
+
 <img width="347" height="471" alt="image" src="https://github.com/user-attachments/assets/9e03cada-03e1-4290-bc3e-118382dc21fe" />
 <img width="328" height="371" alt="image" src="https://github.com/user-attachments/assets/b56b9a35-514c-48fc-80eb-796914ed22e3" />
 <img width="254" height="340" alt="image" src="https://github.com/user-attachments/assets/726c03ce-f9aa-4be2-a4b3-85b708eea17f" />
