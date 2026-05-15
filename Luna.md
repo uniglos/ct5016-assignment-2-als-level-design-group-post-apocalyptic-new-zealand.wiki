@@ -39,6 +39,7 @@ The enemies of the level are creations born of snow and ice created by the curse
 _**The Initial Idea**_
 
 <img width="428" height="397" alt="image" src="https://github.com/user-attachments/assets/f0d5f3c7-0c94-4f46-af02-76a588e65cda" />
+
 This is the initial design for the level, the player would be traversing a narrow ledge in which the ledge is filled with both enemies and traps, this was heavily inspired by The Last Of Us Part II in ‘The Overlook’ Chapter. This level takes place in the southern part of new Zealand due to its alps. This original level design was eventually was revised before the first playtest, the starting position was turned into a bridge. That had collapsed
 <img width="754" height="600" alt="image" src="https://github.com/user-attachments/assets/9b53cccf-31c0-4ea5-ba75-1b4d216c4c26" />
 
