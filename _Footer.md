@@ -1,4 +1,5 @@
 _**The Last Of Us Part II’s Narrative Motive**_
+
 The start of The Last Of Us Part II is highly contested within the game’s fanbase due to two major reasons, the first is that the player is forced to confront their actions in the previous game, we don’t see Joel, the protagonist of the first game as Ellie’s saviour, but as a mass murderer who not only kills the friends and family of the dual protagonist ‘Abbie’. This leads to the second point of contention for the fanbase, Joel’s death. Abbie leads a group to kill Joel in an act of revenge for what he did to her friends and family, Joel is killed very early on in the game in a very brutal fashion, this is the main plot arc for the game, Ellie coming to terms with Joel’s murder and taking revenge along with the repercussions of said revenge.
 
 _**The Last Of Us Part II’s Environmental Guiding**_
