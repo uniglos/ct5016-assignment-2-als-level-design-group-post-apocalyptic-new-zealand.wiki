@@ -115,3 +115,19 @@ assets created for the level The following are, the tower wall, the tower spire 
 
 
 #### Summary
+
+Overall the major changes of the game throughout were minor, here is the development of the mountain
+
+<img width="657" height="383" alt="image" src="https://github.com/user-attachments/assets/31af8c48-34bb-47e6-a85d-a5c7f64eabed" />
+<img width="748" height="420" alt="image" src="https://github.com/user-attachments/assets/310d22f9-fcfa-4596-8119-8dd0ff89fc26" />
+<img width="582" height="417" alt="image" src="https://github.com/user-attachments/assets/6936b36e-f4fe-4ec7-aa85-c5f57c432a5e" />
+
+
+Here is the development of the cave
+<img width="247" height="235" alt="image" src="https://github.com/user-attachments/assets/1aa7416c-3a3a-4021-998a-17c019236427" />
+<img width="358" height="236" alt="image" src="https://github.com/user-attachments/assets/bdaa1202-179d-4cf5-b5ee-7dc4c4deb3fd" />
+<img width="1016" height="429" alt="image" src="https://github.com/user-attachments/assets/5a9e624d-f916-43a6-a349-90c7fdab22f7" />
+
+the rest of the tweaks are minor or cant be seen easily.
+
+
