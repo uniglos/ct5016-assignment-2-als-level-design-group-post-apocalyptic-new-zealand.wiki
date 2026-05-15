@@ -35,3 +35,18 @@ Another large part of inspiration is at the start of The Last Of Us Part II wher
 <img width="464" height="124" alt="image" src="https://github.com/user-attachments/assets/bcc51eaf-d13c-45ae-93ed-5fa108d6d451" />
 
 The enemies of the level are creations born of snow and ice created by the curse that causes the snow around the levels, The frost legion at first look like harmless snow people, however upon closer inspection the frost legion are armed with a variety of weapons.
+
+_**The Initial Idea**_
+
+<img width="428" height="397" alt="image" src="https://github.com/user-attachments/assets/f0d5f3c7-0c94-4f46-af02-76a588e65cda" />
+This is the initial design for the level, the player would be traversing a narrow ledge in which the ledge is filled with both enemies and traps, this was heavily inspired by The Last Of Us Part II in ‘The Overlook’ Chapter. This level takes place in the southern part of new Zealand due to its alps. This original level design was eventually was revised before the first playtest, the starting position was turned into a bridge. That had collapsed
+<img width="754" height="600" alt="image" src="https://github.com/user-attachments/assets/9b53cccf-31c0-4ea5-ba75-1b4d216c4c26" />
+
+<img width="1020" height="373" alt="image" src="https://github.com/user-attachments/assets/e2f97734-d9c1-456a-bc53-aa7037cc3687" />
+*Note that fog is included in this version but has been removed for the screenshot*
+and the initial enemy was moved further away so the player had a gun in time for the first fight.
+
+<img width="901" height="425" alt="image" src="https://github.com/user-attachments/assets/323b5c56-8315-45eb-a228-94c76ce9f3cd" />
+*Green boxes are the ice traps*
+
+
