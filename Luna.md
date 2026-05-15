@@ -13,5 +13,9 @@ Unlike The Last Of Us Part II, GTFO does not have any direct narrative that make
 
 _**GTFO’s Way of guiding.**_
 
-While GTFO takes an incredibly different path than to The Last Of Us Part II in guiding the player, instead of trying to subtly trying to guide the player through lighting and other sneakier environmental methods, the player can find and interact with a terminal and use it to find the room in which the objective of that mission, as explained in a debrief before the mission starts, is located, this terminal can also be used to find in game items to help with finding that item such as keys.	
+While GTFO takes an incredibly different path than to The Last Of Us Part II in guiding the player, instead of trying to subtly trying to guide the player through lighting and other sneakier environmental methods, the player can find and interact with a terminal and use it to find the room in which the objective of that mission, as explained in a debrief before the mission starts, is located, this terminal can also be used to find in game items to help with finding that item such as keys.
+
+_**Conclusion**_
+In conclusion there are multiple ways to give the player hints and/or guides on where to go but the importance to keep the player fully immersed in the world they need to feel like they belong in the world or are apart of the world itself. If this is executed correctly then the player should feel be able to feel like they fully belong in the world the developer has created.
+
 ## Concept Breakdown
