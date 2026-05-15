@@ -3,10 +3,13 @@ _**The Last Of Us Part II’s Narrative Motive**_
 The start of The Last Of Us Part II is highly contested within the game’s fanbase due to two major reasons, the first is that the player is forced to confront their actions in the previous game, we don’t see Joel, the protagonist of the first game as Ellie’s saviour, but as a mass murderer who not only kills the friends and family of the dual protagonist ‘Abbie’. This leads to the second point of contention for the fanbase, Joel’s death. Abbie leads a group to kill Joel in an act of revenge for what he did to her friends and family, Joel is killed very early on in the game in a very brutal fashion, this is the main plot arc for the game, Ellie coming to terms with Joel’s murder and taking revenge along with the repercussions of said revenge.
 
 _**The Last Of Us Part II’s Environmental Guiding**_
+
 The last of us is fairly hands off when it comes to guiding the player through the various levels, such as a mix of environmental lighting and vibrant colour differences, for example during one of the flashbacks that leads up to cutting the zebra free from some barbed wire. The pathway that leads up to the zebra is clear from the tree’s however still surrounded, so the light shines nearly directly on the path, furthermore they have the path be well travelled such as a desire path, therefore the player is given a clear environmental pathway to follow. Another way in which the player is guided through the various levels is by the character they are playing as looking at a structure, this is reflected in the camera by a slight zoom, this gives the hint to the player that they need to find a way into that area.
 
 **_GTFO’s Narrative Motive_**
+
 Unlike The Last Of Us Part II, GTFO does not have any direct narrative that makes the player immediately want revenge. Instead it entices the player through their weird circumstance for example who is the warden, how did the player become a convict and why is it so important they go into these dens of monsters, and where did the monsters come from and why do they look soo humanoid, GTFO’s narrative is driven by the player’s own interest in the story.
 
 _**GTFO’s Way of guiding.**_
+
 While GTFO takes an incredibly different path than to The Last Of Us Part II in guiding the player, instead of trying to subtly trying to guide the player through lighting and other sneakier environmental methods, the player can find and interact with a terminal and use it to find the room in which the objective of that mission, as explained in a debrief before the mission starts, is located, this terminal can also be used to find in game items to help with finding that item such as keys.	
