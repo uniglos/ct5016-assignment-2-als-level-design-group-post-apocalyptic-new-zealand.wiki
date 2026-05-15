@@ -33,4 +33,5 @@ One major bit of inspiration i had for my level was Read Dead Online’s canyon 
 Another large part of inspiration is at the start of The Last Of Us Part II where Abby is hunting Joel, she is traversing a ledge in which the player has to make sure they do not fall off, this also introduces Abby’s fear of heights, which comes up near the finale of the game.
 
 <img width="464" height="124" alt="image" src="https://github.com/user-attachments/assets/bcc51eaf-d13c-45ae-93ed-5fa108d6d451" />
+
 The enemies of the level are creations born of snow and ice created by the curse that causes the snow around the levels, The frost legion at first look like harmless snow people, however upon closer inspection the frost legion are armed with a variety of weapons.
